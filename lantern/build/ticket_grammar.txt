@@ -1,0 +1,1208 @@
+# Larch & Lantern support tickets: the hand-written grammar that make_tickets.py and
+# make_entities.py read. One template per line; a [section] starts a list.
+#
+# Label rules (decide by the customer's MAIN ask):
+#   shipping          where the order is and how it travels: tracking, delivery times, carriers,
+#                     delays, lost or stolen parcels, damage done in transit (crushed box, dented
+#                     in the parcel) and items missing from the box
+#   returns           sending an item back or exchanging it: return window, labels, drop-off,
+#                     wrong item, size or color shipped, exchanges, the status of a return
+#   refund            money already in motion: refund status or timing, wrong refund amount,
+#                     double charge, a charge after a cancellation, a fee to be refunded
+#   defect            a faulty or broken product, whatever remedy is asked (repair, replacement,
+#                     refund, warranty), including safety incidents (fire, gas, injury, heat)
+#   product_question  sizing, specs, compatibility, stock, care, advice before or during use
+#   order_change      change or cancel an order that has NOT shipped (address, size, item, speed)
+#   account           login, password, email, saved address or card, marketing emails, personal
+#                     data, the Lantern Club membership and points
+#   other             everything else: praise, the website, stores, gift cards, partnerships,
+#                     jobs, donations, price matching
+#
+# Slots: {product} the ticket's product (a catalog name or a short form a customer writes);
+# {product:tents|~Filter|packs&~Larch Line} also restricts it: by category, by a part of the
+# name (~), or both (&). {item} its plain noun (tent, stove); {It} {it} {them} {Is} {is} {was}
+# {has} {Does} {does} agree with it. {order} an order id; {date} a past day with its preposition
+# ("on March 2", "last Tuesday"); {dateb} a bare past day; {fdate} a coming day ("on Friday");
+# {price} the product's price; {fee} a fee (5.95, 6.95, 14.95); {total} an order total;
+# {carrier}; {tracking}; {days} {weeks} small numbers; {symptom} {fit} {topic} from the lists
+# for the product's category; {place}; {size} {size2}; {color}; {email}.
+# A line starting with "!" makes the ticket urgent, "~" low; "*" marks a context line that is
+# used only for its own intent. Fixed text never names a day, a month, a carrier, an amount, an
+# order or a product: slots do (so that make_entities.py can tag every entity).
+
+[ask:shipping]
+Where is my order {order}? Tracking still says label created and nothing since.
+My tracking number {tracking} hasn't moved since {dateb}. Can you check on it?
+I ordered the {product} {date} and it still hasn't arrived. What is going on with my order?
+Tracking for {order} says delivered {date}, but there is nothing at my door and the neighbors don't have it.
+The box for order {order} arrived crushed on one corner and the {product:stoves|cookware|lights|electronics} inside {is} dented. How do you want to handle this?
+Can you tell me roughly when {order} should arrive? It shipped with {carrier} but there is no delivery date.
+The {carrier} tracking page says "not found" for {tracking}. Did you give me the wrong number?
+!The parcel for {order} has had no new scan for over a week. Please open a trace.
+Is my package lost? {carrier} told me to contact the sender about {tracking}.
+I paid for express on {order} and it took {days} days. Express is supposed to be one or two days, right?
+My order came in one box but the {product} {was} not in it. Is it coming separately?
+The driver left the parcel in the rain and the box was soaked through. I am not sure the {item} inside survived.
+Tracking shows a delivery exception about my address on {order}. The address is correct. What do I need to do?
+The {carrier} driver keeps coming while I'm at work. Can the parcel be held at a depot for pickup?
+Do you ship to Canada, and how long does it usually take to get there?
+How long does standard shipping take once an order leaves your warehouse?
+What does express shipping cost, and can it go to a PO box?
+!Tracking says delivered but I was home all day and nobody came to the door. Can you get the delivery photo from {carrier}?
+The box arrived empty except for packing paper. No {item} inside. Order {order}.
+Is order {order} delayed because of the snow? Tracking hasn't updated since {dateb}.
+I never got a shipping confirmation email for {order}. Did it go out?
+One box from {order} arrived but the order has more items than that. Is there a second tracking number?
+The parcel shows delivered to a locker in my building {date}, but I never got the code to open it.
+Your carrier left my order with the wrong apartment again. Can you put a note on my account or tell {carrier}?
+Will {order} make it before the holidays? It's a present.
+Order {order} has been in transit for {weeks} weeks. That is way past the delivery time on your site.
+The outer box had a hole punched through it and the {product:tents|packs|sleeping-pads|sleeping-bags|apparel} {has} a matching gash. Please send a replacement and a label for the damaged one.
+Can you check where my parcel is? The tracking number is {tracking} and it says in transit for many days.
+Somebody I don't know signed for my package. Tracking {tracking} shows a name that isn't anyone here.
+Why does my tracking show the parcel going the wrong direction? It went from the hub back toward your warehouse.
+The shipping email had a broken tracking link. Can you send the tracking number for {order} again?
+Is there an extra charge to have the parcel delivered on a weekend?
+My order {order} was supposed to arrive {date} and it still hasn't come. Is it lost?
+The {product:electronics|lights} arrived with a cracked case and the box was obviously dropped. I'd like a replacement rather than a refund.
+What happens if nobody is home when {carrier} tries to deliver?
+I live in Alaska. Can you send the fuel canisters with the rest of my order?
+How much is shipping to Germany for a heavy tent?
+Do I have to pay import duties on an order to the UK, or is that included?
+The stakes were missing from the bag when the {product:~Tent} arrived. Can you send them?
+!I need to know today whether {order} will arrive, or I have to buy something locally.
+It's been {days} business days and the tracking for {order} has not changed once. When do you open a trace?
+Tracking says out for delivery since this morning. Do drivers usually come in the evening?
+The parcel was left at the bottom of the driveway and the {item} got wet. Is that something you report to {carrier}?
+What carrier do you use for international orders, and how do I track it?
+Tracking says returned to sender for {order}. Why would that happen?
+My {item} came in a box that was ripped open and taped back up. Some parts may be missing.
+The tracking number I got starts with letters I don't recognize. Which carrier is it?
+Shipping says three to six business days. Does that count from the day I ordered?
+My order arrived but the {product:stoves|cookware|lights|electronics|accessories} inside {was} scratched and bent from the box being crushed.
+!Order {order} shows delivered at an address I moved out of. Can you get it back?
+How can I see all my parcels for {order}? I only have one tracking number.
+Can you ask the driver to leave packages at the back door from now on? The front porch isn't safe.
+Did my gift arrive? Tracking for {order} says delivered but my sister hasn't mentioned it.
+My parcel has been stuck at the same hub since {dateb}. Is it held up somewhere?
+Is free shipping really free over the threshold, even for big items like a tent?
+I was charged for standard shipping on {order}. When will it actually leave the warehouse?
+The carrier says my parcel was damaged in their sorting center and is coming back to you. What now?
+Can you track {order} for me? I lost the shipping email.
+Express parcel {tracking} is a day late. Is it still coming today?
+Half of my order came today and the rest is nowhere. Order {order}.
+Tracking for the {product} says delivered, but I found the box opened and empty on my porch.
+The {product:stoves|cookware|lights|electronics} arrived broken. The box was crushed flat in transit and the {item} inside {is} bent.
+My parcel went to the wrong address. Can you send another one or refund me?
+The parcel is already on its way with {carrier}. Can the delivery address still be changed?
+Half the parts of the {product:~Tent} were missing when the box arrived. Will you send the rest?
+Can I get a refund for a parcel that never arrived? Tracking for {order} says delivered.
+The {product:stoves|cookware|lights|electronics} came with a big dent from the box being dropped. {It} still {does} the job, but can I get a replacement?
+Tracking says {order} was returned to sender, but I didn't cancel anything. Why is it coming back to you?
+Can you resend {order}? The carrier lost it and I don't want my money back, I want the {item}.
+The box was open when it arrived and the {product} {is} missing from it. Please send it again.
+{order} came late even though I paid for express. What happened?
+
+[ask:returns]
+I'd like to return the {product} from order {order}. {It} {is} unused and still in the original packaging.
+How many days do I have to return the {product}? {It} arrived {date}.
+The {product} {is} {fit}. Can I exchange {it} for a {size2}?
+I ordered the {product:boots|apparel} in {size} but the one you sent is a different size. Please send the right one and tell me how to send this back.
+The {product} came in a different color than I picked. Can I swap {it} for the {color} one?
+Who pays for the return label if I send back the {product}? {It} {is} not faulty, I just changed my mind.
+I started a return for the {product} {days} days ago and never got the label. Can you resend it?
+I sent back the {product} with your label last week. Can you confirm you received {it}?
+The return page says the window is closed for the {product}. I bought {it} {date}. Can you check?
+Can I return a clearance item I bought on sale? {It} doesn't suit me.
+How do I return just one item from order {order}? I'm keeping the rest.
+I don't have a printer. Can I return the {product} without printing the label?
+The return label you sent says expired at the drop-off counter. Can you send a new one for {order}?
+I want to give back the {product}. {It} {is} too big for me and I have not used {it}.
+Can I exchange the {product:boots} for another model instead of another size?
+I wore the {product:boots} on one short hike and they are half a size too tight. Can I still exchange them?
+!I need a bigger size of the {product:boots} before my trek {fdate}. Can the new pair go out before you get the old one back?
+Where do I drop off a return? Do they pick up from home?
+I mailed the {product} back with my own postage before I saw your label. Will you still process the return?
+The {product} {was} a gift and I don't have the order number. Can I still exchange {it}?
+I set the {product:~Tent} up once in the living room to check the size. Can I still return {it}?
+Your box had a different {item} in it than the {product} I ordered. I need the right one and a label for this one.
+I ordered two sizes of the {product:boots} to try. How do I send back the pair I'm not keeping?
+Can I return opened electronics? The {product:electronics} was opened but never used.
+Is there a restocking fee if I return the {product}?
+I sent back the {product:boots} for the next size up and haven't heard anything about my exchange pair.
+It's been five weeks since the {product} arrived and {it} {is} still unused with tags. Is a return still possible?
+I would like to send back the {product}. {It} {is} heavier than I expected for my trips.
+How do I start a return? I have order {order} and the email it was placed with.
+The {product:apparel} {is} {fit}. Can I swap {it} for a {size2} or do I return {it} and reorder?
+Can I return the {product} at a store instead of mailing {it}?
+My return tracking shows delivered to your warehouse {date}. Is the return being processed?
+I accidentally ordered the {product} twice. Can I send one back?
+I got the {product} as a present and already have one. How do I return {it}?
+What's the return policy on the {product}? I may want to change {it} for a lighter one.
+Do I need the original box to return the {product}? I threw away the outer carton but kept the bag.
+I need to send back the {product}. {It} {does} not suit me. Can you email the return label?
+The {product} I received {is} the women's version but I ordered the men's. Can you swap {it}?
+My kid doesn't like the {product}. How do I send {it} back?
+Do I put the return id inside the box or write it on the outside?
+I tried on the {product:boots} indoors and they're too narrow. Can I exchange them for the wide version?
+Can I return the {product:~Tent} if I only pitched it in the yard once?
+The return for my {product} is stuck at the drop-off point according to tracking. Is that normal?
+I want to return two items from different orders. Can they go in one box?
+Can I exchange the {product} for store credit toward something else?
+I printed the return label but lost the email with the return id. Can you resend it?
+The {product} arrived fine but I found a better fit elsewhere. Send me a return label please.
+I'd like to return the {product} because I bought the wrong size by mistake.
+Can I send the {product:apparel} back if I washed {it} once? I didn't realize the size was off.
+How long after I drop off the return does it reach your warehouse?
+I sent the wrong item back by mistake. Can you send it back to me so I can return the right one?
+The color of the {product} {is} quite different from the photos. I'd like to return {it}.
+Can I swap the {product:~Sleeping Bag} for the long version? I'm too tall for the regular one.
+Your site says thirty days but I thought it was sixty. Can I still return the {product}?
+I received the {product} instead of what I ordered. How do I return {it}?
+Can the return label be sent to my work email instead?
+How do I return an item that I bought as a guest without an account?
+I can't fit the {product} in my car with the rest of our gear. I'd like to send {it} back.
+I'm sending back the {product}. Does it matter which carrier location I use?
+Is it possible to exchange the {product:~Ridgeline|~Venture} for the smaller size? The torso is too long for me.
+Can I get my money back if I send the {product} back unused?
+I want to send the {product} back for a refund. How much do you take off for the label?
+The {product} {is} not broken, I just don't like {it}. How do I send {it} back?
+The order was already delivered, so I guess I can't cancel it. How do I return the {product} instead?
+I received the {product} today but I already bought one in a store. Can I send this one back for a refund?
+Is the return shipping free if the {product} {is} just too small for me?
+I'd like to swap the {product} for a different size. Do I need to cancel and reorder?
+You sent me two of the {product} but I only paid for one. How do I send the extra one back?
+Your package came with someone else's {item} in it instead of mine. Where do I send it?
+
+[ask:refund]
+You emailed that my return for {order} was received. It's been {days} days and nothing on my card. How long does this take?
+My bank shows two charges of {total} for one order. Please refund the duplicate.
+I returned the {product} more than a month ago and still have no refund.
+The refund for the {product} was {fee} less than I paid. Nobody told me about a deduction. What is that for?
+My {product} {was} defective and I returned {it}, but the return shipping was taken off my refund. Please refund the difference.
+I cancelled order {order} the same day I placed it. Was the refund issued?
+Will the original shipping charge also be refunded, or just the item?
+Where's my refund? I sent the {product} back {weeks} weeks ago.
+My card was replaced after I ordered. If you refund the old card, will the money still reach me?
+!This is my third message about the refund for {order}. If I don't see {total} back by {fdate} I am disputing the charge.
+Your agent said the express fee for {order} would be refunded because it was late. I haven't seen it.
+You say the refund was sent, but my bank sees nothing. Can you send a reference number?
+I cancelled {order} before it shipped but my card was still charged {total}. Please reverse it.
+The chat said my refund for the {product} needs a supervisor's approval. Any update?
+I got refunded but the amount is wrong. I paid {total} and only got part of it back.
+After your trace I was told {order} was lost and I'd get a refund. That was two weeks ago.
+Can the refund for my {product} go to store credit instead of my card?
+Does the refund take five business days from today or from when you receive the package?
+I was charged for shipping even though my order was over the free shipping amount. Please refund it.
+You refunded me twice for the same return on {order}. How do I give one back?
+Who gets the refund for a gift return, me or the person who paid?
+My refund shows as pending on my statement. When will it go through?
+The refund went to my old PayPal account. Can you send it to my card instead?
+I was charged {total} for an order that I never placed. Can you refund it?
+How long do refunds take to appear on a credit card after you issue them?
+I returned the whole order {order} but only got a refund for one item.
+The refund for my damaged {item} was approved but hasn't arrived after a week.
+I paid with a gift card and a credit card. Where does the refund for {order} go?
+My Lantern Club voucher was used on {order}. Do I get the voucher back with the refund?
+I still see a hold of {total} on my card for the cancelled order. When is it released?
+Can you confirm the refund amount for my return before it is processed?
+I returned the {product} and got an email that the refund was issued. My bank says nothing came in.
+I was charged twice for the express upgrade on {order}. Can you refund one of them?
+The duplicate order you cancelled was still charged. When do I get that money back?
+I need the refund for {order} soon. It has been over two weeks since your warehouse got the box.
+Why was {fee} deducted from my refund? The {item} arrived with the wrong label.
+Do I get my shipping back if the {product} {was} faulty?
+My refund was issued to a card that is now closed. What happens to the money?
+I was promised a goodwill refund on {order} and it never showed up.
+Can you check the status of my refund? Order {order}, return sent {date}.
+I was told the refund would come within five business days of receipt. It's day {days}.
+Was the refund for {order} sent to my debit card or my credit card?
+The refund for the missing {item} never came through.
+I returned the {product} and got less back than the price on my receipt.
+My bank statement shows a charge for {order} even though you cancelled it on your side.
+!I'm a student and I really need the {total} refund for {order} back this week.
+You charged me again after the refund. Two charges and one refund for {order}.
+How do I know the refund is on its way? I didn't get an email.
+I see a refund but it's for the wrong order number. Mine was {order}.
+The refund for the lost parcel on {order} only covered the item, not the shipping I paid.
+My refund for the clearance {item} was refused, but {it} arrived broken. Can you look again?
+Is the refund for the {product} going back to the card I used, or as a voucher?
+I received a partial refund for {order}. When do I get the rest?
+Please refund the shipping on {order}. You sent the wrong item, so I shouldn't have paid it.
+The supervisor approved my refund {date}. Where is the money?
+My refund was cut by the cost of the label even though the {item} {was} defective.
+You took the points off my account for the return but the refund itself never arrived.
+I cancelled my order {order} within the hour and still see the full amount charged.
+How long until the refund from my return of the {product} reaches my account?
+Can you resend the refund confirmation for {order}? I need it for my records.
+My refund came back as a voucher. I wanted it on my card.
+I returned the {product} and the label was free, but the money is still not on my card.
+My return was delivered to your warehouse {date}. When does the money come back?
+I cancelled {order} and you confirmed it. When is the money back on my card?
+You cancelled {order} because the {product} {was} out of stock. When do I get my money?
+The parcel for {order} was lost and I chose a refund instead of a new one. Where is it?
+I sent back the {product} because it was broken, and the refund only covered part of the price.
+The refund for the {product} I returned shows on your side but my bank account says nothing.
+I sent the {product} back for an exchange, but you refunded me instead. I'd rather have the money than wait, is that final?
+
+[ask:defect]
+The zipper on my {product:~Sleeping Bag|~Jacket|~Tent|~Parka} came off the track on the third night and now it won't close at all.
+!My {product:~Spark|~Flash Cook|~Simmer} flared up when I lit it and singed my glove. Is this a known problem?
+!We used the {product:~Twin Burner|~Single Burner} under the shelter and two of us got headaches and felt dizzy. The flames were yellow.
+The battery door on my {product:~Headlamp} won't stay shut and I lost a battery on a night walk.
+One of the poles on my {product:~Tent} snapped while I was setting it up. No wind, no force.
+The hip belt buckle on my {product:~Pack|~Carrier} cracked across the middle. Is it covered?
+My {product:~Air Pad|~Self-Inflating|~Mattress} goes flat in about an hour. I can't find a hole, so I think it's the valve.
+My {product} {symptom}. {It} {is} only a few weeks old. What are my options?
+The sole on the {product:boots} is peeling away from the upper at the toe after very few miles.
+!My {product:~Power Bank} got extremely hot while charging and the case is bulging. Is it safe to throw away?
+My {product:~Shell|~Rain|~Parka} soaked through in two hours of rain. The seams look fine. Is this a defect?
+The housing on my {product:~Filter|~Purifier} has a crack and dirty water drips out around it.
+The {product:~GPS} keeps freezing on the map screen and I have to pull the batteries to restart it.
+!When I screw the {product:~Spark|~Flash Cook|~Simmer} onto a canister I hear hissing and smell gas, even with the valve closed.
+!The lever lock on my {product:~Trekking Poles} gave way on a descent and I fell and cut my hand.
+The shoulder strap stitching on my {product:~Pack|~Carrier|~Vest} tore loose after one overnight.
+My {product:~Lantern|~Headlamp|~Flashlight} stopped charging. The light by the port doesn't come on with any cable.
+The handle on my {product:~Kettle|~Pan|~Pot|~Cook Set|~Press} came loose and wobbles. I'm afraid of burning myself.
+My {product:boots} started leaking on the left side after twenty minutes in wet grass.
+The {product:~Solar Panel} charges my phone very slowly even in full sun, and one port doesn't work at all.
+The door zipper on my {product:~Tent} is broken and the slider won't close the teeth.
+The {product} {symptom}. I'd like a replacement or a refund.
+The {product} {symptom} the first time I used {it}. Is this covered by the warranty?
+I've had the {product} for about a year and {it} {symptom}. Can {it} be repaired?
+Is my headlamp part of the recall? The battery door on the {product:~Trailbeam 300} pops open.
+My {product:packs&~Larch Line} has a lifetime warranty, right? A buckle broke after three years.
+The igniter on my {product:~Spark 2|~Simmer|~Flash Cook} stopped clicking after a few uses. No spark at all.
+!The {product:~Power Bank|~Power Station|~Solar} started smoking while plugged in overnight. I unplugged it right away.
+I used the {product:~Sleeping Bag|~Quilt} well above its rating and still froze. The insulation is clumped near the feet.
+The {product} stopped working and I'm going out again soon. Can you send a replacement quickly?
+The seam on the rain fly of my {product:~Tent} leaks along the top.
+The {product:~Pot|~Kettle|~Press} has a crack in the bottom after one trip and leaks water.
+The {product} arrived working but {it} {symptom} after a week. I want {it} replaced.
+My {product:~Headlamp|~Lantern|~Flashlight} won't turn on even with new batteries.
+The fabric on my {product:packs} ripped along a seam with a normal load.
+The valve on my {product:~Air Pad|~Self-Inflating|~Mattress|~Pillow} came off in my hand.
+!My {product:~Headlamp} got so hot it burned my forehead. I took it off right away.
+An eyelet on the {product:boots} broke off on the second hike. Can I get them fixed?
+I think my {product} {is} faulty: {it} {symptom}.
+The warranty on the {product} should still apply. {It} {symptom}. How do I make a claim?
+My {product:~Power Bank|~Power Station} shows the wrong battery level and shuts off at half charge.
+The {product:~Squeeze Filter|~Gravity Filter} is so slow it barely drips even after backflushing.
+The stitching on my {product:apparel} is coming apart at the shoulder after a month.
+The {product} I got as a replacement {symptom} too. This is the second one.
+!The {product:~Spark|~Simmer|~Twin Burner|~Multifuel} keeps burning after I close the valve. That can't be right.
+The {product:~Chair} broke under my weight even though I'm well under the limit.
+The coating is peeling inside my {product:~Pan|~Pot|~Cook Set}. Is it still safe to cook in?
+My {product:~Sleeping Bag} zipper splits open behind the slider every night.
+The floor of my {product:~Tent} started leaking at the corners in light rain.
+The strap anchor on my {product:~Ridgeline|~Venture|~Expedition 80|~Carrier} pulled out of the frame.
+The screen on my {product:~GPS|~Messenger|~Radio} went black and won't come back.
+!The {product:~Power Bank|~Power Station} caught fire while charging in my car. Nobody was hurt but the seat is scorched.
+I'd like to make a warranty claim for my {product}. {It} {symptom}.
+The light on my {product:lights} flickers and then dies after a few minutes.
+The {product:~Air Pad} has a bubble forming between the baffles.
+The {product} {symptom} and I've only used {it} twice. Can I send {it} back for a refund?
+The lid of my {product:~Pot|~Kettle|~Cook Set} doesn't fit anymore after the first use. It warped.
+The laces on my {product:boots} snapped and the hooks bent. They're two months old.
+Can I return the {product}? {It} {symptom}.
+A buckle on the {product:packs} broke and I want my money back.
+My {product} {symptom}. I sent photos to the warranty email last week.
+The {product:lights|electronics|stoves} arrived today and {does} not work at all, straight out of the box.
+Is it normal that my {product:~Air Pad|~Self-Inflating} loses air every night? It's only a month old.
+I want to return the {product} because {it} {symptom}.
+Can I get my money back for the {product}? {It} {symptom}.
+I'd like to exchange my {product}. {It} {symptom} on the first trip.
+The {product} I just received {symptom}. Should I send {it} back?
+Is this covered? The {product} {symptom} after one season.
+The new {product} {symptom}. I haven't even taken {it} outside yet.
+How do I send back a {product} that {symptom}?
+
+[ask:product_question]
+{Does} the {product:~Spark|~Flash Cook|~Simmer|~Multifuel} work well at high altitude in winter?
+When will the {product} be back in stock?
+I'm between two sizes and have a wide forefoot. {Does} the {product:boots} run true to size?
+Will the footprint I have work with the {product:~Tent}?
+Can I take the {product:~Power Bank|~Power Station} on a plane in my carry-on?
+Which of your tents would fit two adults and a big dog without being too heavy?
+What is the packed weight of the {product}?
+{Is} the {product} in stock right now?
+{Does} the {product:tents|sleeping-bags|sleeping-pads} come with a carry bag or a stuff sack?
+What is the R-value of the {product:~Pad|~Mattress}? I want to sleep on snow.
+{Does} the {product:~Filter|~Purifier|~Tablets} remove viruses, or only bacteria?
+Will the {product:~Ridgeline|~Venture|~Expedition 80|~Alpine 35} adjust down to a short torso?
+Which fuel canisters fit the {product:~Spark|~Flash Cook|~Simmer|~Twin Burner}?
+{Is} the {product:~Sleeping Bag|~Quilt} warm enough for {topic}?
+Should I size up in the {product:~Jacket|~Parka|~Fleece|~Hoodie} if I want to wear a fleece under it?
+What's the weight limit of the {product:~Child Carrier|~Chair|~Ridgeline 65}?
+What is the difference between the {product} and the one above it in your range?
+How do I clean the {product} after a muddy trip?
+Can the {product:~Tent} handle snow, or is it only for summer?
+How many people really fit inside the {product:~Tent}?
+{Is} the {product:tents|apparel|boots|packs} waterproof or just water resistant?
+How long does the battery of the {product:~Headlamp|~Lantern} last on the brightest setting?
+Can I wash the {product:~Sleeping Bag|~Quilt|~Liner} in a machine?
+What warranty comes with the {product}?
+I'm going on {topic}. {Is} the {product} a good choice for that?
+{Does} the {product:boots} need breaking in before a long hike?
+Can the {product:~Power Bank|~Power Station} charge a laptop, or only phones?
+How do I store the {product} over the winter?
+What temperature is the {product:~Sleeping Bag|~Quilt} really comfortable at?
+{Is} the {product:stoves} safe to use inside a tent vestibule?
+Which pad would you pair with the {product:~Sleeping Bag|~Quilt} for winter camping?
+{Does} the {product:~Ridgeline|~Venture|~Trailhead|~Alpine 35} have a sleeve for a hydration bladder?
+What size {is} the {product} when packed down?
+Can I use the {product:~Pot|~Kettle|~Pan|~Cook Set} on an open fire?
+How many charges does the {product:~Power Bank|~Power Station} give a phone?
+{Does} the {product} come in other colors?
+{Is} the {product:apparel} true to size, or {does} {it} run small?
+What is the difference between the regular and the women's {item}?
+Can I buy spare parts for the {product}?
+How bright is the {product:~Headlamp|~Lantern|~Flashlight}, and does it have a red light mode?
+Which of your packs would you recommend for a first thru-hike?
+I'm a cold sleeper. Which bag would you suggest for {topic}?
+Do you sell a footprint that matches the {product:~Tent}?
+{Does} the {product:~Filter} work with the bottles I already have?
+What's in the box with the {product}?
+{Is} the {product:~Tent} freestanding, or does it need stakes?
+Can I bring fuel for the {product:stoves} on a flight?
+How long does the {product:~Power Bank|~Power Station|~Messenger} take to recharge from empty?
+{Is} the {product} made from recycled materials?
+What would you recommend for a seven-year-old's first backpack?
+How do I re-waterproof the {product:~Shell|~Rain|~Parka}?
+{Is} the {product:boots} wide enough for orthotic insoles?
+{Does} the {product} need any assembly when it arrives?
+How heavy {is} the {product} compared to the {item} I have now?
+Will the {product:~Air Pad|~Self-Inflating} fit inside a mummy sleeping bag?
+{Is} the {product:cookware} dishwasher safe?
+Can the {product:~Headlamp|~Lantern|~Flashlight} run on rechargeable batteries?
+{Does} the {product:~Ridgeline|~Venture} come in more than one torso size?
+I'm planning {topic}. What layers would you suggest?
+{Is} the {product} suitable for kids?
+What's the best way to dry the {product} after rain?
+Which is warmer, a down quilt or a synthetic bag, for {topic}?
+What does the warranty on the {product} cover if a zipper breaks one day?
+Is it normal for a new {product:~Tent} to smell a bit like plastic?
+I got a thorn puncture in my {product:~Air Pad|~Self-Inflating|~Mattress} on a trip. How do I patch it myself?
+{Does} the {product:lights|electronics} come with batteries, or do I need to buy them?
+My old pair broke at the toe. Which size of the {product:boots} should I order?
+My {product:~Sleeping Bag|~Quilt} works great. How should I store it so it stays warm for years?
+Can I use another brand of fuel with my {product:~Spark|~Flash Cook|~Simmer}? Mine works fine so far.
+Will the {product} be easy to return if it doesn't suit me, or should I check the size chart first?
+How long should the {product} last if I use it every weekend?
+
+[ask:order_change]
+Can I change the shipping address on order {order}? It hasn't shipped yet.
+Please cancel order {order}. I placed it by mistake.
+I ordered the {product:boots|apparel} in the wrong size. Can you change it to {size2} before it ships?
+Can I add a fuel canister to order {order} before it goes out?
+I need to remove the {product} from order {order}. The rest can ship.
+Is it too late to cancel {order}? I placed it an hour ago.
+Can you upgrade {order} to express? It hasn't left the warehouse yet.
+I picked the wrong color for the {product} on {order}. Can you switch it to {color}?
+I ordered as a guest and typed my address wrong. Can you fix it before it ships?
+Please cancel my order {order} before it ships. I found the {item} locally.
+Can I combine my two orders into one shipment?
+The checkout used my old address for {order}. How do I change it to my new one before it ships?
+I just placed {order} and want to change the {product} to the larger model.
+Can you hold {order} for a week before shipping? I'll be away.
+I placed the same order twice. Please cancel one of them.
+Can I change the delivery method on {order} from standard to express?
+!Please stop order {order} from shipping. I need to change the address today.
+I'd like to cancel just the {product} from my order and keep the rest.
+Is my order {order} still in processing? I want to make a change.
+Can I swap the {product} on my order for the {color} one before it ships?
+I entered my work address on {order}. Can it go to my home instead?
+Please change the quantity of the {product} on order {order} from two to one.
+I forgot to add a second {item} to order {order}. Can you add it so it ships together?
+Can I still edit my order {order}? I need a different size of the {product:boots|apparel}.
+Can you split order {order} so that the in-stock items ship now?
+Please cancel order {order}. My plans changed and I no longer need the {item}.
+I meant to choose the regular size of the {product:~Sleeping Bag|~Pad}, not the long one. Can you fix my order?
+How do I change the address on an order that hasn't shipped? I can't find the button.
+Can you replace the {product} on order {order} with the women's version?
+Please cancel {order} if it hasn't shipped. I'll reorder with my partner's account.
+I'd like to change my order to pick up instead of delivery.
+Can I change the apartment number on {order}? It's missing from the address.
+I chose express by mistake on {order}. Can you switch it to standard and refund the difference?
+I want to cancel the whole order {order}. It was a gift that isn't needed anymore.
+Can I change the name on order {order}? It's a present for my brother.
+My order {order} has the wrong zip code. Can you correct it before it goes out?
+Can I cancel my order and place a new one with the {product} instead?
+Please don't ship {order} until I confirm the address. I'm moving next week.
+Can I use a Lantern Club voucher on {order} that I already placed?
+I want to add gift wrapping to order {order} before it ships.
+Could you change my order {order} to ship to my parents' address?
+Is there any way to change the {product} on my order to a different model?
+I ordered {order} {date} and need to cancel it right away, before it leaves.
+Please change the {product:boots} on my order to size {size2}.
+The stove on order {order} is the wrong model. I meant to pick the {product:~Spark 2|~Simmer} with the igniter.
+Can I take the fuel canister off {order} so it can ship by express?
+I placed order {order} a few minutes ago. Can I still change the payment card?
+Please cancel order {order}. The total was higher than I expected.
+Can you change the shipping on {order} to a PO box?
+My order {order} still says paid. Can I swap one item before it ships?
+I need to cancel order {order}. Can you confirm when it's done?
+Could you change the {product:apparel} on my order from {size} to {size2}?
+Please update {order} to ship to my office. The building has a mailroom.
+Can I cancel part of {order}? I only need the {product} now.
+I just noticed I ordered the kids' version of the {product}. Can you switch it before shipping?
+My order {order} hasn't shipped. Can I add a second {item} to it?
+Before {order} ships, can you change it to the {product} in the bigger size?
+Can I delay the shipment of {order} until after the holidays?
+Please change {order} so the parcel goes to my neighbor's address.
+I want to change my order to the {product} instead of the one I picked.
+I'd like to reduce {order} to just one {item}.
+Can you change the delivery address on {order} before it ships? I just moved.
+I want to cancel {order} and get my money back. It hasn't shipped yet.
+Please cancel {order} and refund me. It's still in processing.
+Can you change the {product} on my order to a different size before it ships, or will I have to return it later?
+Can I switch the shipping on {order} to express before it leaves the warehouse?
+My order {order} hasn't shipped yet. Can you send it to my work address instead?
+Before it ships, please take the {product} off {order} and refund the difference.
+I placed {order} with the wrong email address. Can you correct it on the order?
+
+[ask:account]
+I've clicked forgot password five times and the reset email never arrives.
+!I got a message that the email on my account was changed to one I don't recognize. Please lock my account.
+Please take me off your marketing emails. The unsubscribe link doesn't work.
+I would like my account and all personal data you hold about me deleted.
+How do I change the email on my account? The old one is a work address.
+!I got a confirmation for order {order} for {total} that I did not place. Somebody is in my account.
+Where do I change the default shipping address in my profile?
+It says my account is locked after too many tries. How do I get back in?
+I'd like a copy of all the personal data you hold about me.
+How many Lantern Club points do I have, and when do they expire?
+My points from order {order} never showed up in my Lantern Club balance.
+How do I join the Lantern Club? I already have an account.
+Can I use my Lantern Club points to pay for shipping?
+The password reset link says it has expired. I just clicked it.
+How do I remove a saved card from my account?
+I ordered as a guest. Can I add that order to my new account?
+My Lantern Club points disappeared after a return. Why?
+Can I transfer my Lantern Club points to my husband's account?
+I want to close my account. What happens to my points?
+I can't sign in on my phone but it works on my laptop.
+I stopped getting order emails after I changed my email address.
+How many points do I need for a voucher?
+Why did I lose points on my account when I sent something back?
+Please update the name on my account. I recently got married.
+I keep getting your newsletter even though I unsubscribed.
+How do I turn off the marketing emails but keep order updates?
+Is there a fee to be in the Lantern Club?
+My points balance is negative. How did that happen?
+Can I have two accounts with the same email address?
+!Someone changed the password on my account and I can't get in. My card is saved there.
+How long do you keep my order history after I close my account?
+I never got the confirmation email to activate my account.
+Do Lantern Club points expire if I don't buy anything for a while?
+Can I change my account email to my new address without losing my points?
+Please delete my saved addresses. I don't want them stored.
+How do I see my past orders? My account shows none.
+My Lantern Club voucher didn't apply at checkout.
+What personal data do you collect when I make an account?
+I'd like to stop you from using my data for marketing.
+Can my partner and I share one Lantern Club account?
+I joined the Lantern Club after my last order. Do I get points for it?
+The site says my email is already in use but I never made an account.
+I want to change my password but I don't remember the old one.
+How do I update my phone number on my account?
+Do I earn points on shipping charges?
+I got an email about points expiring. How many do I have left?
+Can you merge my two accounts? I used different emails by mistake.
+My account shows the wrong name on my orders.
+How long is the password reset link valid?
+Who handles data deletion requests and how long does it take?
+Do you sell my data to other companies?
+Did I earn points on order {order}? It was delivered {date}.
+Why can't I redeem 600 points? I only get a voucher for part of them.
+I want to download my order history for my records.
+My login works but the Lantern Club page says I'm not a member.
+Can I get my points back if I cancel an order that used a voucher?
+Please make sure my account is closed and my data removed.
+How do I change the email address on an order I already placed? I changed my account email.
+Do you have two-factor login? I want to make my account safer.
+I keep getting texts from you. How do I stop them?
+I got an email saying my account was accessed from another country. Was it me?
+Why can't I see order {order} in my account? I placed it while signed in.
+My saved address is wrong and my next order will go there. How do I fix it in my profile?
+Your shipping emails still go to my old address. How do I update the email on my account?
+The Lantern Club points from the {product} I returned were taken off twice.
+I want to stop every email from you, even the shipping updates.
+I can't log in to track my order. The password reset never comes.
+Can I get a refund of my Lantern Club points as money?
+
+[ask:other]
+~I just want to say your agent was really helpful with my last order.
+Do you have a store or showroom where I can try things on?
+Do you price match? I saw the {product} cheaper somewhere else.
+Do you sell gift cards?
+I run a scout troop. Do you offer discounts or donations for youth groups?
+Are you hiring for the warehouse in Quarry Falls?
+I'm a blogger and would love to review some of your gear. Who do I talk to?
+~Your website search is broken on my phone. Typing anything just reloads the page.
+Do you offer wholesale prices for an outfitter shop?
+~Love the new catalog design, just wanted to tell you.
+Can I recycle my old gear with you?
+Do you have a printed catalog you can mail me?
+Do you sponsor trail races or outdoor events?
+~Your checkout page keeps logging me out. Just letting you know.
+What are your support hours on weekends?
+Can I visit the warehouse to pick up an order in person?
+Do you offer student or military discounts?
+~Thanks for the handwritten note in my package, it made my day.
+Is there a phone number I can call to talk to someone?
+Do you rent gear, or only sell it?
+I'd like to suggest a product: a lighter camp chair for backpacking.
+~The photos on your site are beautiful. Who takes them?
+Do you have an affiliate program?
+Do you ship gift orders with a message card?
+I'm writing a school report about outdoor companies. Can I ask a few questions?
+~Your packaging uses a lot of plastic. Could you cut back?
+Do you have a referral program?
+Can I order by phone instead of online?
+~Your new site is much slower than the old one.
+Who makes your own-brand gear, and where is it made?
+Do you have an app?
+I want to file a complaint about how I was spoken to on the phone.
+Do you hold any in-person events or workshops?
+Can I get an invoice with my company name for tax purposes?
+Do you do custom embroidery on jackets?
+~Shout out to the person who packed my order, everything was perfect.
+Is your company owned by a bigger brand?
+Do you have a newsletter for trip ideas?
+How can I become a product tester?
+Do you have a lost and found for items left at your pop-up event?
+Are your prices going up next year?
+Can I pay with cryptocurrency?
+Do you donate to trail conservation?
+I'd like to partner with you for a podcast sponsorship.
+What's the address of your headquarters?
+~Just a heads up that a link in your last newsletter is broken.
+Do you offer layaway or payment plans?
+Can I send you photos from my trip for your website?
+Do you have a corporate gifting program for our team?
+I need a W-9 from your company for our purchasing department.
+~Great experience overall, keep up the good work.
+Do you have gear you sell second hand?
+Is there a way to leave a review for an agent?
+How do I apply for an internship?
+~Your site has a typo on the about page.
+Do you sell through other stores in countries you don't ship to?
+Can I talk to someone about a bulk order for a summer camp?
+Do you have plans to open a store in Seattle?
+Who do I contact about a media inquiry?
+~I had a great chat with your assistant at midnight, very handy.
+Can you tell me more about how you choose the brands you sell?
+Do you have the {product} on display in a store anywhere?
+Do you price match the {product} if it goes on sale next week?
+~I'd like to compliment the agent who sorted out my order {order}.
+Your website shows the {product} at two different prices. Which one is right?
+~I'd love to see the {product} in more colors. Please pass that on.
+Can I send a gift card instead of shipping the {product} as a present?
+
+# Paraphrase asks: the same needs in other words (no "refund", "return", "tracking", "cancel",
+# "account"...). They never occur in train; about a quarter of the validation and test messages
+# use them, so that a model must generalize beyond the training vocabulary.
+[para:shipping]
+My box from you still isn't here and it's been ages since I paid.
+Nothing has shown up at my house yet for {order}. Is it on a truck somewhere?
+The courier's site hasn't updated in a week. Is my stuff stuck?
+When can I expect the {product} to reach me? I ordered it {date}.
+My neighbor says a driver dropped something off, but I can't find it anywhere.
+The {product} still hasn't turned up and I need it soon. Where is it right now?
+The order I placed {date} seems to have vanished. Nobody has knocked on my door.
+What day will the {product} get to me if I order it today?
+The cardboard was torn to pieces when it got here, and the {item} took a hit.
+Your courier left my things out in the rain.
+How many days until stuff reaches Australia?
+Is it normal for an order to sit in one city for five days?
+I've been waiting forever for {order}. Is it even on its way?
+Someone else got my box. The name on the slip isn't mine.
+It's been two weeks and my gear is nowhere to be seen.
+The courier keeps missing me. Can they come at a different time?
+
+[para:returns]
+The {product} {is} {fit}. Could I trade {it} for a {size2}?
+Not happy with the {product}. I'd like to mail {it} to you and undo the purchase.
+Can I hand back the {product}? {It} still {has} the tags on.
+I'd like to give the {product} back. {It} just isn't for me.
+Can I bring the {product} back if I never took {it} outside?
+You packed the wrong size of the {product}. How do I get the right one?
+Can I trade the {product} for the next size up?
+I've changed my mind about the {product}. How does that work with you?
+The {product} I got isn't the color I chose. Can I get the other one?
+Until when can I change my mind about the {product}?
+Who covers postage if I don't want the {product} after all?
+I need to get rid of the {product} I bought, unused. What's the process with you?
+Do I pay anything for posting the {product} to your warehouse if I don't keep {it}?
+Can I mail the {product} to you without a printer?
+The {product} {is} nothing like the pictures. I'd like to undo the purchase.
+My son doesn't want the {product}. Can we hand {it} back?
+
+[para:refund]
+When will the {total} for the {product} I mailed to you show up on my statement?
+I still haven't been reimbursed for {order}.
+Where is my reimbursement for the {product} I posted to you?
+You took {total} from me twice for one order.
+My statement shows the payment for {order} even though it was called off.
+I was paid back less than I spent on the {product}.
+How long until I'm credited for the {product}?
+The amount you credited me for {order} is short by {fee}.
+I haven't been paid back for the lost box yet.
+Has my credit for the {product} gone through? It's been a week.
+You billed me two times for the same order.
+My PayPal shows no credit yet for the {product} I posted to you.
+I want to be reimbursed for the express fee on {order}. It came late.
+When does the credit for my called-off order appear?
+I paid {total} and only got half of it returned to me.
+Is my reimbursement for {order} stuck somewhere?
+
+[para:defect]
+The {product:lights|electronics} {is} dead after three uses.
+My {product:~Air Pad|~Self-Inflating|~Mattress} is flat every morning now.
+The zip on my {product:~Tent|~Sleeping Bag|~Jacket} came apart on day two.
+The {product:~Tent} lets water in at the seams in light rain.
+The {product:stoves} refuses to light no matter what I try.
+A strap on my {product:packs} ripped clean off on the first hike.
+The {product:boots} let water in after ten minutes on wet grass.
+My {product:~Headlamp|~Lantern} keeps going dark by itself.
+The sole of my {product:boots} came unglued.
+The handle on the {product:~Kettle|~Pot|~Pan} wobbles and feels unsafe.
+!The {product:~Power Bank} gets scary hot when I plug it in.
+My {product:~Filter} drips dirty water around the seal.
+The {product} {is} falling apart after one weekend. Can I get a new one?
+The fabric on the {product:packs|tents} tore along a seam with a light load.
+My {product:~GPS} freezes on the start screen every time.
+Am I covered? The {product} quit working after a month.
+
+[para:product_question]
+How many grams {is} the {product}?
+Can the {product:~Tent} stand up to snow and strong wind?
+Will two grown-ups fit in the {product:~Tent} comfortably?
+Will the {product:~Sleeping Bag|~Quilt} keep me cozy at freezing temperatures?
+Can I buy the {product} right now, or is it sold out?
+Would the {product} suit a beginner?
+Can I cook for four people on the {product:stoves}?
+How long will the {product:~Headlamp|~Lantern} run on one charge?
+{Is} the {product:apparel|boots} roomy or snug?
+What would you pick for my first winter trip, the {product} or something else?
+Can I throw the {product:~Sleeping Bag|~Quilt} in the washer?
+How do I look after the {product} so it lasts?
+Will rain get through the {product:apparel|tents}?
+Can my eight-year-old carry the {product:packs}?
+Will the {product:~Power Bank} top up my phone more than once?
+{Is} the {product} heavy to carry all day?
+
+[para:order_change]
+I made a mistake on {order}. Can you stop it from going out?
+Please don't send {order}. I no longer need it.
+Can I still edit the street name on {order}? It hasn't left yet.
+I typed my house number wrong on {order}. Can you fix it while it's still in the warehouse?
+Is it possible to drop the {product} from my order while it's still being packed?
+Can I get the {product} in {size2} instead? I just ordered {it} a minute ago.
+I'd like to undo the order I just placed.
+Can you put my order on hold? I'm away next week.
+Hold off on sending {order}. I want to add something first.
+I picked the slow delivery by accident. Can you make {order} go faster?
+Please send {order} to my office instead of my home. It's still processing.
+I want to scrap order {order}. It's still showing as paid.
+Can I amend {order}? I want a different color of the {product}.
+Can you delete the {product} from the order I placed this morning?
+My order has the wrong recipient name. Can you correct it before it leaves?
+Stop {order} please. I ordered the same thing twice.
+
+[para:account]
+I can't get into my profile on your site anymore.
+The reset link you sent me doesn't work.
+How do I stop the newsletters? I get three a week.
+!Someone else seems to be using my profile. I see orders I never made.
+Please erase everything you have stored about me.
+How do I update my login details?
+My loyalty balance looks too low after my last order.
+How do I get a voucher with my rewards?
+Can I remove my saved payment method from my profile?
+Your site says my username is taken, but I never registered.
+I want a copy of the information you keep on me.
+How do I close my profile for good?
+My rewards vanished after I sent something back.
+I'm locked out after a few tries. How do I get back in?
+Please stop sending me promotions.
+Can I move my rewards to my wife's profile?
+
+[para:other]
+Is there a shop in Portland where I can see your tents in person?
+Do you have any jobs open at the warehouse?
+Can I buy a voucher for my brother's birthday?
+Would you support our school's hiking club?
+Your app keeps freezing when I open it.
+I'd like to write about your gear on my blog.
+Can my company buy in bulk at a lower price?
+Who should I talk to about a partnership?
+Do you match prices from other shops?
+~The person on the phone was very kind, please tell them.
+Can I come by the warehouse to collect something?
+Do you give anything to trail charities?
+Is there a student deal?
+Your online catalog has a broken link.
+Can I pay in installments?
+Where is your company based?
+
+# Context sentences: a fact of the situation, told before the ask. They come from the intent's own
+# pool or from a neighbor's (see NEIGHBORS in make_tickets.py), so words alone do not give the
+# label away. "*" lines are used only for their own intent; "&" lines (a return already sent)
+# lend themselves only to an ask that also speaks of sending something back.
+[context:shipping]
+I ordered the {product} {date} and it shipped with {carrier}.
+*The tracking for {order} last updated {date}.
+I paid extra for express shipping on this order.
+*My order {order} shows as shipped, tracking {tracking}.
+The package came {date}, a few days later than promised.
+*The driver left the box at the wrong door.
+
+[context:returns]
+&I sent the {product} back with your prepaid label last week.
+&The {product} {was} {fit}, so I started a return.
+&I returned the {product} from order {order} {date}.
+&Your warehouse received my return {date}, according to tracking.
+&I dropped the box off at the carrier counter {date}.
+&The return label you emailed worked fine.
+&I sent back two items from {order} in one box.
+
+[context:refund]
+I paid {total} for order {order}.
+My card was charged {total} {date}.
+*I paid with a card that has since been replaced.
+*You confirmed the refund by email {date}.
+The order total was {total} including shipping.
+
+[context:defect]
+*The {product} {symptom}.
+*After a few uses the {product} {symptom}.
+I've had the {product} for about {weeks} weeks.
+*I bought the {product} {date} and used it on one trip.
+*The {product} worked fine at first.
+
+[context:product_question]
+I'm planning {topic}.
+*I'm looking at the {product}.
+*I already own the {product}.
+I'm new to camping and still learning.
+I've had good luck with your gear before.
+
+[context:order_change]
+I placed order {order} {date}.
+*I just placed an order for the {product}.
+*My order {order} still says paid.
+*I ordered the {product} an hour ago.
+*The order hasn't shipped yet.
+
+[context:account]
+I've had an account with you for years.
+I'm a Lantern Club member.
+My account email is {email}.
+I changed my email address recently.
+I usually shop as a guest.
+
+[context:other]
+I've been a customer for a long time.
+I've bought a lot of gear from you over the years.
+My friends all shop with you.
+I found you through a hiking forum.
+
+# Detail sentences that make_entities.py adds to raise the number of entities per message
+# ("*": the order has shipped, so never after a cancellation or an order change).
+[detail]
+*It shipped with {carrier} {date}.
+I paid {price} for the {product}.
+The order number is {order}.
+I ordered it {date} and paid {total} in all.
+*The {product} was delivered {date}.
+*Tracking says {carrier} has had it since {dateb}.
+The total came to {total}.
+My order {order} was placed {date}.
+*It was sent with {carrier}, I think.
+I was charged {fee} for shipping.
+The receipt says {total}.
+*It arrived {date}.
+I placed the order {date}.
+The {product} cost me {price}.
+*{carrier} picked it up {date}.
+
+# A second, smaller ask for the 6% of messages with two intents (labeled by the main ask).
+[second:shipping]
+Also, when will the rest of my order ship?
+Also, can you send me the tracking number again?
+One more thing: do you ship to Canada?
+And is my other order on its way?
+
+[second:returns]
+Also, I may want to return the other item too.
+Also, how long do I have to send something back?
+And can you send a return label for the other item?
+One more thing: can I exchange the jacket for another size?
+
+[second:refund]
+Also, I'm still waiting on a refund from my last return.
+And when will I see the refund for the cancelled item?
+Also, was I charged twice?
+
+[second:defect]
+Also, the zipper on my other bag broke last week.
+Also, my headlamp from the same order stopped working.
+And the stove I bought last year has stopped sparking.
+
+[second:product_question]
+Also, is the other color back in stock yet?
+And does the tent come with a stuff sack?
+Also, which pad would you recommend for winter?
+
+[second:order_change]
+Also, can you change the address on my other order before it ships?
+And please cancel the second order I placed by mistake.
+
+[second:account]
+Also, can you take me off the marketing emails?
+And my password reset still isn't working.
+Also, my Lantern Club points look wrong.
+
+[second:other]
+Also, do you have a store near me?
+And your website keeps logging me out.
+Also, do you sell gift cards?
+
+# The 3% of very short messages (they may have fewer than 8 words).
+[short:shipping]
+where is my stuff??
+where is {order}
+tracking not moving
+eta on {order}?
+parcel lost??
+box came crushed
+still not here
+wheres my package
+{order} still not here
+tracking {tracking} stuck
+where is my {product}?
+{order} delivered?? not here
+any update on {order}
+[short:returns]
+return {order} pls
+how do i return this
+need a return label
+wrong size sent
+exchange for bigger size?
+return label for {order}?
+want to return the {product}
+exchange the {product}?
+return window for {order}?
+[short:refund]
+refund??
+where is my refund
+charged twice
+refund still missing
+refund for {order}??
+refund status {order}
+still no refund for {order}
+[short:defect]
+zipper broke
+tent pole snapped
+stove wont light
+headlamp is dead
+pad keeps deflating
+my {product} broke
+{product} stopped working
+{product} {is} faulty
+[short:product_question]
+is it in stock?
+weight of the {product}?
+does it fit 2 people
+back in stock when?
+{product} in stock?
+{is} the {product} waterproof?
+size advice for {product}?
+[short:order_change]
+cancel {order}
+change my address pls
+cancel my order
+wrong size, change it
+cancel {order} please
+change address on {order}
+[short:account]
+cant log in
+password reset broken
+unsubscribe me
+points missing
+locked out of account
+how many points do i have
+delete my account pls
+[short:other]
+store hours?
+gift cards?
+are you hiring
+nice work guys
+do you price match?
+love your shop
+
+[greet:email]
+Hi,
+Hello,
+Hi there,
+Hello team,
+Hi Larch & Lantern,
+Dear Sir or Madam,
+Good morning,
+Good afternoon,
+Hi folks,
+Hey,
+Dear support team,
+Hello there,
+
+[greet:chat]
+hi
+hello
+hey
+hi there
+hello?
+Hi!
+
+[greet:form]
+Hi,
+Hello,
+Hi there,
+
+[thanks]
+Thanks,
+Thank you,
+Thanks a lot,
+Best,
+Regards,
+Kind regards,
+Cheers,
+Many thanks,
+Thanks in advance,
+Best regards,
+
+[filler]
+I've been a customer for years.
+I love your gear, so this is a first.
+Sorry if this is the wrong place to ask.
+I hope this is the right address.
+I tried the help pages first.
+I'm writing from my phone, sorry for typos.
+I already tried the chat earlier.
+This is my second message about this.
+!This is the third time I'm writing about this.
+Not a big deal, just want to understand.
+Any help is appreciated.
+Please get back to me when you can.
+
+[deadline]
+We leave for {place} {fdate}.
+I need it for a trip {fdate}.
+We fly out {fdate}.
+My trip starts {fdate}.
+I'm heading to {place} {fdate} and need this sorted.
+It's a birthday present for {fdate}.
+
+[place]
+the coast
+the Cascades
+the Sierra
+the Smokies
+the Rockies
+the Wind Rivers
+the Adirondacks
+a hut trip
+a canoe trip
+the desert
+Iceland
+a family campout
+
+[topic:tents]
+winter camping in the mountains
+a windy coastal trip
+car camping with two kids
+backpacking above treeline
+[topic:sleeping-bags]
+nights around freezing
+a winter trip in the Adirondacks
+summer car camping
+a late fall backpacking trip
+[topic:sleeping-pads]
+sleeping on snow
+side sleeping on cold ground
+a week of car camping
+[topic:packs]
+a week-long trek
+a first thru-hike
+day hikes with a toddler
+[topic:boots]
+muddy spring hikes
+a long trek in the Alps
+everyday walking in winter
+[topic:apparel]
+a ski trip
+cold, wet hiking in the fall
+a winter city break
+[topic:stoves]
+cooking above 12,000 feet
+a group trip of six people
+quick coffee on day hikes
+[topic:cookware]
+cooking for two on the trail
+a family car camping trip
+[topic:lights]
+night trail running
+a week in a cabin without power
+[topic:electronics]
+a ten-day trip without outlets
+a trek in Nepal
+[topic:water]
+travel in South America
+backpacking with murky creeks
+[topic:accessories]
+steep descents with a heavy pack
+long weekends at the lake
+
+[symptom:tents]
+{has} a pole that snapped at a joint
+{has} a door zipper that won't close
+{has} a fly seam that leaks
+{has} a floor that lets water in at the corners
+{has} a clip that broke off the body
+[symptom:sleeping-bags]
+{has} a zipper that splits behind the slider
+{has} insulation that clumped at the feet
+{has} a seam that is coming apart
+{has} a broken drawcord toggle
+[symptom:sleeping-pads]
+won't hold air overnight
+{has} a valve that leaks
+{has} a baffle that burst
+{has} a slow leak I can't find
+[symptom:packs]
+{has} a buckle that cracked
+{has} a strap that tore loose
+{has} a lid zipper that broke
+{has} a frame stay that bent
+{has} a seam that ripped
+[symptom:boots]
+{has} a sole that is peeling off
+{has} started leaking in wet grass
+{has} an eyelet that broke off
+{has} a heel counter that split
+[symptom:apparel]
+{has} a seam that is coming apart
+{has} a hole after a few wears
+{has} stitching that unraveled
+[symptom:jacket]
+{has} a zipper that broke
+{has} started soaking through in light rain
+{has} a seam that is coming apart
+{has} a snap that fell off
+[symptom:parka]
+{has} a zipper that broke
+{has} a baffle that lost its fill
+{has} a seam that is coming apart
+[symptom:pants]
+{has} a zipper that broke
+{has} started soaking through in light rain
+{has} a seam that split at the knee
+[symptom:stoves]
+{has} an igniter that stopped sparking
+won't stay lit
+{has} a valve that sticks
+{has} a yellow, sooty flame
+[symptom:cookware]
+{has} a handle that came loose
+{has} a crack that leaks
+{has} a coating that is peeling
+{has} a lid that no longer fits
+[symptom:lights]
+won't turn on
+won't charge
+{has} started flickering and dying
+{has} a switch that stopped responding
+[symptom:headlamp]
+won't turn on
+{has} started flickering and dying
+{has} a battery door that won't stay shut
+{has} a switch that stopped responding
+{has} a strap clip that snapped
+[symptom:electronics]
+won't charge
+{has} started shutting off at half battery
+{has} a port that stopped working
+{has} started getting very hot while charging
+{has} started freezing on the start screen
+[symptom:water]
+{has} a cap that leaks
+{has} a crack near the base
+{has} a seam that leaks
+[symptom:filter]
+{has} a cracked housing
+{has} started dripping unfiltered water at the seal
+{has} clogged after one use
+[symptom:purifier]
+won't turn on
+{has} a cap that cracked
+{has} a lamp that stopped lighting
+[symptom:reservoir]
+{has} a bite valve that leaks
+{has} a seam that leaks
+[symptom:accessories]
+{has} a joint that cracked
+{has} broken under a normal load
+{has} a leg that bent
+[symptom:trekking-poles]
+{has} a lock that slips
+{has} a section that cracked
+{has} a tip that snapped off
+
+[fit:tents]
+smaller inside than I expected
+too heavy for my solo trips
+too big for the sites I use
+[fit:sleeping-bags]
+too short for me
+too warm for summer
+too narrow at the shoulders
+[fit:sleeping-pads]
+too narrow for me
+too bulky in my pack
+too short for my height
+[fit:packs]
+too long in the torso for me
+too small for my gear
+uncomfortable on my hips
+[fit:boots]
+half a size too small
+too narrow at the toes
+too big in the heel
+too stiff for my feet
+[fit:apparel]
+a size too big
+too tight in the shoulders
+too short in the sleeves
+not the fit I expected
+[fit:stoves]
+bigger than I need
+too heavy for backpacking
+[fit:cookware]
+too small for two people
+heavier than I expected
+[fit:lights]
+not as bright as I need
+heavier than I expected
+[fit:electronics]
+bigger than I need
+heavier than I expected
+[fit:water]
+too slow for a group
+bigger than I expected
+[fit:accessories]
+bulkier than I expected
+heavier than I expected
+[fit:trekking-poles]
+too short for my height
+heavier than I expected

@@ -1,0 +1,41 @@
+# The stack of this book, December 2026. Install PyTorch first
+# (section 3.2.2), then: pip install -r requirements.txt
+torch==2.16.0
+torchvision==0.29.2
+# the libraries this book teaches: exact versions
+transformers==5.27.1
+huggingface_hub==2.8.0
+tokenizers==0.23.3
+safetensors==0.8.0
+hf-xet==1.8.2
+kernels==0.19.3
+datasets==5.2.0
+accelerate==1.16.0
+peft==0.22.0
+trl==1.20.0
+bitsandbytes==0.51.0
+sentence-transformers==6.3.0
+diffusers==0.43.0
+timm==1.0.32
+torchcodec==1.0.0
+evaluate==0.4.6
+trackio==0.47.0
+optimum==2.3.1
+onnx==1.24.0
+onnxruntime==1.32.0
+onnxscript==0.7.2
+gguf==0.19.0
+gradio==6.34.0
+smolagents==1.26.1
+# helper libraries: lower bounds only
+scikit-learn>=1.6
+pandas>=2.2
+matplotlib>=3.9
+pillow>=11
+psutil>=6
+soundfile>=0.13
+fastapi>=0.115
+uvicorn>=0.30
+httpx>=0.27
+pydantic>=2
+openai>=1.98

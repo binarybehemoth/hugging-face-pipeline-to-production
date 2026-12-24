@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Ticket mood, no network</title>
+  <script type="importmap">
+  { "imports": {
+    "@huggingface/transformers": "./lib/transformers.min.js" } }
+  </script>
+  <script type="module">
+    import { pipeline, env } from "@huggingface/transformers";
+
+    env.allowRemoteModels = false;          // never the Hub
+    env.allowLocalModels = true;            // off by default here
+    env.localModelPath = "./models/";
+    env.backends.onnx.wasm.wasmPaths = {
+      mjs: "./lib/ort-wasm-simd-threaded.asyncify.mjs",
+      wasm: "./lib/ort-wasm-simd-threaded.asyncify.wasm" };
+    const $ = (id) => document.getElementById(id);
+    const classify = await pipeline("text-classification",
+      "Xenova/distilbert-base-uncased-finetuned-sst-2-english",
+      { dtype: "q8" });
+    $("go").disabled = false;
+    $("go").onclick = async () => {
+      const [top] = await classify($("ticket").value);
+      $("result").textContent =
+        `${top.label} ${top.score.toFixed(4)}`;
+    };
+  </script>
+</head>
+<body>
+  <textarea id="ticket" spellcheck="false"></textarea>
+  <button id="go" disabled>Classify</button>
+  <p id="result"></p>
+</body>
+</html>

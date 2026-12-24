@@ -1,0 +1,14 @@
+{
+  "name": "hf-book-js",
+  "version": "1.0.0",
+  "description": "JavaScript listings of Chapters 29 and 73 (Transformers.js in Node)",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@huggingface/inference": "4.14.3",
+    "@huggingface/transformers": "4.3.2"
+  }
+}

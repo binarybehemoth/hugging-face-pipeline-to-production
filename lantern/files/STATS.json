@@ -1,0 +1,494 @@
+{
+ "version": "1.0",
+ "handbook": {
+  "documents": 60,
+  "public": 45,
+  "internal": 15,
+  "words": 35805
+ },
+ "passages": {
+  "count": 416,
+  "max_words": 160,
+  "words": {
+   "min": 19,
+   "median": 85,
+   "max": 186,
+   "mean": 89.4
+  }
+ },
+ "products": {
+  "count": 150
+ },
+ "orders": {
+  "count": 60,
+  "status": {
+   "processing": 8,
+   "shipped": 14,
+   "delivered": 26,
+   "returned": 6,
+   "cancelled": 6
+  }
+ },
+ "tickets": {
+  "count": 3000,
+  "splits": {
+   "train": 2000,
+   "validation": 400,
+   "test": 600
+  },
+  "labels": {
+   "refund": 298,
+   "defect": 364,
+   "order_change": 271,
+   "returns": 543,
+   "account": 237,
+   "product_question": 479,
+   "other": 153,
+   "shipping": 655
+  },
+  "labels_test": {
+   "order_change": 54,
+   "refund": 60,
+   "product_question": 96,
+   "returns": 108,
+   "defect": 72,
+   "shipping": 132,
+   "other": 30,
+   "account": 48
+  },
+  "priority": {
+   "normal": 2093,
+   "urgent": 304,
+   "low": 603
+  },
+  "channel": {
+   "chat": 1023,
+   "form": 699,
+   "email": 1278
+  },
+  "noisy_train": 40,
+  "flags": {
+   "lower": 360,
+   "typo": 240,
+   "two": 180,
+   "short": 90
+  },
+  "words": {
+   "min": 2,
+   "median": 24,
+   "max": 55,
+   "mean": 23.9
+  },
+  "with_order_id": 854,
+  "with_real_order": 112,
+  "with_product": 1613,
+  "ask_frames": {
+   "shipping": 71,
+   "returns": 69,
+   "refund": 69,
+   "defect": 70,
+   "product_question": 71,
+   "order_change": 69,
+   "account": 68,
+   "other": 67
+  },
+  "held_out_frames_every": 0,
+  "baselines": {
+   "tfidf_logreg": {
+    "settings": "TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True) + LogisticRegression(max_iter=1000), fit on train, scored on test",
+    "accuracy": 0.8717,
+    "macro_f1": 0.8442,
+    "test_paraphrases": 154,
+    "accuracy_on_paraphrases": 0.6429,
+    "accuracy_alpha_0.1": 0.9017,
+    "f1": {
+     "shipping": 0.8723,
+     "returns": 0.9321,
+     "refund": 0.8545,
+     "defect": 0.8889,
+     "product_question": 0.8792,
+     "order_change": 0.8077,
+     "account": 0.8966,
+     "other": 0.6222
+    },
+    "confusion": {
+     "labels": [
+      "shipping",
+      "returns",
+      "refund",
+      "defect",
+      "product_question",
+      "order_change",
+      "account",
+      "other"
+     ],
+     "matrix": [
+      [
+       123,
+       2,
+       0,
+       1,
+       5,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       103,
+       0,
+       2,
+       2,
+       0,
+       0,
+       0
+      ],
+      [
+       8,
+       0,
+       47,
+       2,
+       3,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       64,
+       6,
+       0,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       0,
+       0,
+       91,
+       2,
+       0,
+       0
+      ],
+      [
+       6,
+       3,
+       1,
+       1,
+       1,
+       42,
+       0,
+       0
+      ],
+      [
+       3,
+       0,
+       1,
+       2,
+       0,
+       2,
+       39,
+       1
+      ],
+      [
+       6,
+       3,
+       1,
+       0,
+       3,
+       3,
+       0,
+       14
+      ]
+     ]
+    }
+   },
+   "majority": {
+    "label": "shipping",
+    "accuracy": 0.22,
+    "macro_f1": 0.0451
+   },
+   "keyword_rule": {
+    "keywords": {
+     "shipping": [
+      "tracking",
+      "delivered",
+      "package",
+      "parcel",
+      "arrive",
+      "arrived",
+      "shipping",
+      "carrier",
+      "transit",
+      "delivery"
+     ],
+     "returns": [
+      "return",
+      "exchange",
+      "send back",
+      "swap",
+      "label"
+     ],
+     "refund": [
+      "refund",
+      "charged",
+      "charge",
+      "money",
+      "bank",
+      "card"
+     ],
+     "defect": [
+      "broke",
+      "broken",
+      "crack",
+      "leak",
+      "stopped",
+      "won't",
+      "defect",
+      "warranty",
+      "snapped",
+      "faulty"
+     ],
+     "product_question": [
+      "does",
+      "which",
+      "recommend",
+      "weight",
+      "stock",
+      "warm",
+      "waterproof",
+      "size"
+     ],
+     "order_change": [
+      "cancel",
+      "change",
+      "address",
+      "before it ships",
+      "switch"
+     ],
+     "account": [
+      "account",
+      "password",
+      "log in",
+      "sign in",
+      "points",
+      "lantern club",
+      "data",
+      "unsubscribe",
+      "email"
+     ],
+     "other": [
+      "store",
+      "gift card",
+      "hiring",
+      "discount",
+      "sponsor",
+      "website",
+      "thanks"
+     ]
+    },
+    "accuracy": 0.5133,
+    "macro_f1": 0.5122
+   }
+  }
+ },
+ "entities": {
+  "count": 1500,
+  "splits": {
+   "train": 1000,
+   "validation": 200,
+   "test": 300
+  },
+  "no_entity": 225,
+  "entities": {
+   "PRODUCT": 1177,
+   "CARRIER": 493,
+   "DATE": 1213,
+   "ORDER": 646,
+   "MONEY": 768
+  },
+  "entities_by_split": {
+   "train": {
+    "PRODUCT": 769,
+    "CARRIER": 328,
+    "DATE": 789,
+    "ORDER": 433,
+    "MONEY": 508
+   },
+   "validation": {
+    "DATE": 158,
+    "ORDER": 90,
+    "PRODUCT": 155,
+    "CARRIER": 56,
+    "MONEY": 103
+   },
+   "test": {
+    "PRODUCT": 253,
+    "DATE": 266,
+    "MONEY": 157,
+    "CARRIER": 109,
+    "ORDER": 123
+   }
+  },
+  "tags": {
+   "O": 44500,
+   "B-PRODUCT": 1177,
+   "I-PRODUCT": 2973,
+   "B-CARRIER": 493,
+   "I-CARRIER": 482,
+   "B-DATE": 1213,
+   "I-DATE": 1171,
+   "B-ORDER": 646,
+   "B-MONEY": 768,
+   "I-MONEY": 768
+  },
+  "tokens": {
+   "min": 7,
+   "median": 36,
+   "max": 71,
+   "mean": 36.1
+  },
+  "test_only_products": 26,
+  "test_product_mentions": 253,
+  "test_mentions_of_test_only_products": 52,
+  "test_product_mentions_unseen_in_train": 71
+ },
+ "qa": {
+  "count": 900,
+  "splits": {
+   "train": 700,
+   "test": 100,
+   "validation": 100
+  },
+  "documents": 60,
+  "documents_by_split": {
+   "train": 60,
+   "validation": 33,
+   "test": 34
+  },
+  "passages": 394,
+  "passages_by_split": {
+   "train": 303,
+   "validation": 44,
+   "test": 47
+  },
+  "public_share": 0.742,
+  "question_words": {
+   "min": 5,
+   "median": 16,
+   "max": 37,
+   "mean": 15.9
+  },
+  "answer_words": {
+   "min": 7,
+   "median": 23,
+   "max": 42,
+   "mean": 22.9
+  },
+  "max_jaccard_to_gold": {
+   "value": 0.385,
+   "qa_id": "Q-0213",
+   "gold_id": "q24"
+  },
+  "passage_leak": 0,
+  "unknown_passages": 0
+ },
+ "chats": {
+  "count": 1200,
+  "splits": {
+   "train": 1000,
+   "test": 100,
+   "validation": 100
+  },
+  "kinds": {
+   "answer": 900,
+   "followup": 150,
+   "refusal": 150
+  },
+  "kinds_by_split": {
+   "train": {
+    "answer": 700,
+    "followup": 150,
+    "refusal": 150
+   },
+   "validation": {
+    "answer": 100
+   },
+   "test": {
+    "answer": 100
+   }
+  },
+  "two_user_turns": 150,
+  "assistant_replies": 1350,
+  "replies_failing_style": 0,
+  "reply_words": {
+   "min": 4,
+   "median": 18,
+   "max": 41,
+   "mean": 18.0
+  },
+  "max_jaccard_user_to_gold": 0.385
+ },
+ "questions": {
+  "count": 80,
+  "types": {
+   "numeric": 21,
+   "fact": 21,
+   "unanswerable": 8,
+   "procedure": 14,
+   "comparison": 16
+  },
+  "with_passages": 72,
+  "passages_per_question": {
+   "1": 64,
+   "2": 8,
+   "0": 8
+  }
+ },
+ "preferences": {
+  "count": 400,
+  "why": {
+   "greeting": 80,
+   "verbose": 80,
+   "no_source": 80,
+   "wrong_format": 80,
+   "hedging": 80
+  },
+  "rejected_failing_rules": {
+   "greeting:answer_first": 76,
+   "greeting:no_greeting": 80,
+   "hedging:answer_first": 80,
+   "no_source:source_tag": 80,
+   "verbose:answer_first": 80,
+   "verbose:no_greeting": 21,
+   "verbose:short": 80,
+   "wrong_format:amounts": 11,
+   "wrong_format:source_tag": 80
+  }
+ },
+ "tool_calls": {
+  "count": 240,
+  "kinds": {
+   "one": 140,
+   "none": 60,
+   "two": 40
+  },
+  "calls": {
+   "track_parcel": 58,
+   "product_info": 72,
+   "start_return": 35,
+   "get_order": 55
+  },
+  "tool_results_with_error": 35,
+  "final_words": {
+   "min": 6,
+   "median": 18,
+   "max": 52,
+   "mean": 19.2
+  }
+ },
+ "files_bytes": 4303011
+}

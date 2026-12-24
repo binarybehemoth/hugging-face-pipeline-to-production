@@ -1,0 +1,3338 @@
+[
+ {
+  "order_id": "LL-48201",
+  "customer": "Beatriz Sandoval",
+  "email": "beatriz.sandoval@example.com",
+  "placed": "2026-11-30",
+  "placed_time": "19:35 PT",
+  "status": "processing",
+  "method": "international",
+  "carrier": "Northstar Global Post",
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Edinburgh, United Kingdom",
+  "items": [
+   {
+    "sku": "PCK-3078",
+    "name": "Larch Line Pack Rain Cover M",
+    "qty": 2,
+    "price": 25.0
+   },
+   {
+    "sku": "SLB-2501",
+    "name": "Northhollow Ember 20 Sleeping Bag",
+    "qty": 1,
+    "price": 189.0
+   }
+  ],
+  "subtotal": 239.0,
+  "shipping": 27.95,
+  "total": 266.95,
+  "events": []
+ },
+ {
+  "order_id": "LL-48202",
+  "customer": "Delphine Alvarez",
+  "email": "delphine.alvarez@example.com",
+  "placed": "2026-11-14",
+  "placed_time": "08:20 PT",
+  "status": "cancelled",
+  "method": "express",
+  "carrier": null,
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": "2026-11-14",
+  "destination": "Denver, CO, US",
+  "items": [
+   {
+    "sku": "BOT-4486",
+    "name": "Stonebrook Kids Trek Boot",
+    "qty": 1,
+    "price": 79.0
+   },
+   {
+    "sku": "TNT-2163",
+    "name": "Northhollow Basecamp 6 Tent",
+    "qty": 1,
+    "price": 549.0
+   }
+  ],
+  "subtotal": 628.0,
+  "shipping": 14.95,
+  "total": 642.95,
+  "events": []
+ },
+ {
+  "order_id": "LL-48203",
+  "customer": "Odette Kovac",
+  "email": "odette.kovac@example.com",
+  "placed": "2026-09-19",
+  "placed_time": "21:05 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP3643370567",
+  "shipped": "2026-09-21",
+  "estimated_delivery": null,
+  "delivered": "2026-09-28",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Missoula, MT, US",
+  "items": [
+   {
+    "sku": "PCK-3085",
+    "name": "Cairnway Child Carrier",
+    "qty": 1,
+    "price": 279.0
+   }
+  ],
+  "subtotal": 279.0,
+  "shipping": 0.0,
+  "total": 279.0,
+  "events": [
+   {
+    "date": "2026-09-21",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-22",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-23",
+    "place": "Spokane, WA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-24",
+    "place": "Reno, NV",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-25",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-28",
+    "place": "Missoula",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-09-28",
+    "place": "Missoula",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48204",
+  "customer": "Fiona Albrecht",
+  "email": "fiona.albrecht@example.com",
+  "placed": "2026-11-27",
+  "placed_time": "09:50 PT",
+  "status": "shipped",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP2919284564",
+  "shipped": "2026-11-27",
+  "estimated_delivery": "2026-12-02",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Reno, NV, US",
+  "items": [
+   {
+    "sku": "PCK-3001",
+    "name": "Larch Line Trailhead 28 Daypack",
+    "qty": 1,
+    "price": 89.0
+   }
+  ],
+  "subtotal": 89.0,
+  "shipping": 0.0,
+  "total": 89.0,
+  "events": [
+   {
+    "date": "2026-11-27",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-30",
+    "place": "Dallas, TX",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48205",
+  "customer": "Colm Duarte",
+  "email": "colm.duarte@example.com",
+  "placed": "2026-09-04",
+  "placed_time": "20:05 PT",
+  "status": "returned",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP4639691237",
+  "shipped": "2026-09-08",
+  "estimated_delivery": null,
+  "delivered": "2026-09-11",
+  "returned": "2026-09-21",
+  "cancelled": null,
+  "destination": "Missoula, MT, US",
+  "items": [
+   {
+    "sku": "APR-7171",
+    "name": "Larch Line Beanie",
+    "qty": 2,
+    "price": 22.0
+   },
+   {
+    "sku": "TNT-2041",
+    "name": "Larch Line Summit 3 Tent",
+    "qty": 1,
+    "price": 349.0
+   }
+  ],
+  "subtotal": 393.0,
+  "shipping": 0.0,
+  "total": 393.0,
+  "events": [
+   {
+    "date": "2026-09-08",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-09",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-10",
+    "place": "Denver, CO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-11",
+    "place": "Missoula",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-09-11",
+    "place": "Missoula",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48206",
+  "customer": "Esther Marchetti",
+  "email": "esther.marchetti@example.com",
+  "placed": "2026-11-19",
+  "placed_time": "16:50 PT",
+  "status": "delivered",
+  "method": "express",
+  "carrier": "Bluejay Express",
+  "tracking": "BJX605398637",
+  "shipped": "2026-11-20",
+  "estimated_delivery": null,
+  "delivered": "2026-11-23",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Fort Collins, CO, US",
+  "items": [
+   {
+    "sku": "TNT-2420",
+    "name": "Cairnway Ridge 2 Tent (2025 Edition)",
+    "qty": 1,
+    "price": 139.0
+   }
+  ],
+  "subtotal": 139.0,
+  "shipping": 14.95,
+  "total": 153.95,
+  "events": [
+   {
+    "date": "2026-11-20",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-23",
+    "place": "Fort Collins",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-11-23",
+    "place": "Fort Collins",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48207",
+  "customer": "Vera Castillo",
+  "email": "vera.castillo@example.com",
+  "placed": "2026-10-15",
+  "placed_time": "22:50 PT",
+  "status": "cancelled",
+  "method": "express",
+  "carrier": null,
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": "2026-10-15",
+  "destination": "Seattle, WA, US",
+  "items": [
+   {
+    "sku": "PCK-3008",
+    "name": "Larch Line Trailhead 18 Daypack",
+    "qty": 1,
+    "price": 69.0
+   }
+  ],
+  "subtotal": 69.0,
+  "shipping": 14.95,
+  "total": 83.95,
+  "events": []
+ },
+ {
+  "order_id": "LL-48208",
+  "customer": "Yusuf Nieminen",
+  "email": "yusuf.nieminen@example.com",
+  "placed": "2026-11-30",
+  "placed_time": "07:05 PT",
+  "status": "processing",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "San Diego, CA, US",
+  "items": [
+   {
+    "sku": "PWR-6036",
+    "name": "Brightfen Trail GPS 2",
+    "qty": 1,
+    "price": 199.0
+   }
+  ],
+  "subtotal": 199.0,
+  "shipping": 0.0,
+  "total": 199.0,
+  "events": []
+ },
+ {
+  "order_id": "LL-48209",
+  "customer": "Dalia Petrov",
+  "email": "dalia.petrov@example.com",
+  "placed": "2026-12-01",
+  "placed_time": "12:35 PT",
+  "status": "processing",
+  "method": "express",
+  "carrier": "Bluejay Express",
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Spokane, WA, US",
+  "items": [
+   {
+    "sku": "PCK-3050",
+    "name": "Cairnway Hydration Vest 12",
+    "qty": 1,
+    "price": 79.0
+   }
+  ],
+  "subtotal": 79.0,
+  "shipping": 14.95,
+  "total": 93.95,
+  "events": []
+ },
+ {
+  "order_id": "LL-48210",
+  "customer": "Arjun Rasmussen",
+  "email": "arjun.rasmussen@example.com",
+  "placed": "2026-11-26",
+  "placed_time": "10:50 PT",
+  "status": "shipped",
+  "method": "express",
+  "carrier": "Bluejay Express",
+  "tracking": "BJX912749221",
+  "shipped": "2026-11-27",
+  "estimated_delivery": "2026-12-02",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Duluth, MN, US",
+  "items": [
+   {
+    "sku": "WTR-8001",
+    "name": "Quillwater Squeeze Filter",
+    "qty": 1,
+    "price": 39.0
+   }
+  ],
+  "subtotal": 39.0,
+  "shipping": 14.95,
+  "total": 53.95,
+  "events": [
+   {
+    "date": "2026-11-27",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-30",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48211",
+  "customer": "Fiona Duarte",
+  "email": "fiona.duarte@example.com",
+  "placed": "2026-11-26",
+  "placed_time": "19:20 PT",
+  "status": "shipped",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP2018452233",
+  "shipped": "2026-11-27",
+  "estimated_delivery": "2026-12-02",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Denver, CO, US",
+  "items": [
+   {
+    "sku": "ACC-9015",
+    "name": "Cairnway Carbon Trekking Poles",
+    "qty": 1,
+    "price": 129.0
+   },
+   {
+    "sku": "STV-3362",
+    "name": "Emberline Flash Cook System Mini",
+    "qty": 1,
+    "price": 99.0
+   }
+  ],
+  "subtotal": 228.0,
+  "shipping": 0.0,
+  "total": 228.0,
+  "events": [
+   {
+    "date": "2026-11-27",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-30",
+    "place": "Salem, OR",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48212",
+  "customer": "Andre Demir",
+  "email": "andre.demir@example.com",
+  "placed": "2026-11-11",
+  "placed_time": "07:05 PT",
+  "status": "cancelled",
+  "method": "express",
+  "carrier": null,
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": "2026-11-11",
+  "destination": "Boston, MA, US",
+  "items": [
+   {
+    "sku": "APR-7108",
+    "name": "Sablecrest Gale Shell Jacket Women's",
+    "qty": 1,
+    "price": 189.0
+   },
+   {
+    "sku": "LGT-5143",
+    "name": "Glowmoss Beacon 1000 Lantern",
+    "qty": 1,
+    "price": 79.0
+   }
+  ],
+  "subtotal": 268.0,
+  "shipping": 14.95,
+  "total": 282.95,
+  "events": []
+ },
+ {
+  "order_id": "LL-48213",
+  "customer": "Arjun Ferreira",
+  "email": "arjun.ferreira@example.com",
+  "placed": "2026-11-27",
+  "placed_time": "22:35 PT",
+  "status": "shipped",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP5802928074",
+  "shipped": "2026-11-30",
+  "estimated_delivery": "2026-12-03",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Portland, OR, US",
+  "items": [
+   {
+    "sku": "ACC-9064",
+    "name": "Larch Line Seam Sealer and Waterproofing Kit",
+    "qty": 2,
+    "price": 16.0
+   },
+   {
+    "sku": "WTR-8001",
+    "name": "Quillwater Squeeze Filter",
+    "qty": 1,
+    "price": 39.0
+   }
+  ],
+  "subtotal": 71.0,
+  "shipping": 5.95,
+  "total": 76.95,
+  "events": [
+   {
+    "date": "2026-11-30",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48214",
+  "customer": "Amara Corrigan",
+  "email": "amara.corrigan@example.com",
+  "placed": "2026-12-01",
+  "placed_time": "20:50 PT",
+  "status": "processing",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Portland, OR, US",
+  "items": [
+   {
+    "sku": "PAD-2618",
+    "name": "Larch Line Self-Inflating Pad",
+    "qty": 1,
+    "price": 89.0
+   },
+   {
+    "sku": "TNT-2205",
+    "name": "Cairnway Ridge 2 Tent",
+    "qty": 1,
+    "price": 199.0
+   }
+  ],
+  "subtotal": 288.0,
+  "shipping": 0.0,
+  "total": 288.0,
+  "events": []
+ },
+ {
+  "order_id": "LL-48215",
+  "customer": "Nina Valdez",
+  "email": "nina.valdez@example.com",
+  "placed": "2026-11-28",
+  "placed_time": "15:50 PT",
+  "status": "shipped",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP3308127765",
+  "shipped": "2026-11-30",
+  "estimated_delivery": "2026-12-03",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Portland, OR, US",
+  "items": [
+   {
+    "sku": "ACC-9008",
+    "name": "Emberline Isobutane Fuel 450 g",
+    "qty": 2,
+    "price": 9.5
+   },
+   {
+    "sku": "BOT-4415",
+    "name": "Stonebrook Ridgeway Mid Boot",
+    "qty": 1,
+    "price": 169.0
+   },
+   {
+    "sku": "LGT-5129",
+    "name": "Glowmoss Hearth Lantern",
+    "qty": 1,
+    "price": 49.0
+   }
+  ],
+  "subtotal": 237.0,
+  "shipping": 0.0,
+  "total": 237.0,
+  "events": [
+   {
+    "date": "2026-11-30",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Denver, CO",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48216",
+  "customer": "Mateo Oduya",
+  "email": "mateo.oduya@example.com",
+  "placed": "2026-11-18",
+  "placed_time": "17:35 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP1687343027",
+  "shipped": "2026-11-19",
+  "estimated_delivery": null,
+  "delivered": "2026-11-27",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Minneapolis, MN, US",
+  "items": [
+   {
+    "sku": "CKW-3526",
+    "name": "Larch Line Insulated Mug",
+    "qty": 2,
+    "price": 22.0
+   },
+   {
+    "sku": "LGT-5101",
+    "name": "Glowmoss Trailbeam 300 Headlamp",
+    "qty": 1,
+    "price": 39.0
+   },
+   {
+    "sku": "PAD-2648",
+    "name": "Cairnway Foam Sit Pad",
+    "qty": 1,
+    "price": 19.0
+   }
+  ],
+  "subtotal": 102.0,
+  "shipping": 0.0,
+  "total": 102.0,
+  "events": [
+   {
+    "date": "2026-11-19",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-20",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-23",
+    "place": "Salt Lake City, UT",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-24",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-25",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-27",
+    "place": "Minneapolis",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-11-27",
+    "place": "Minneapolis",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48217",
+  "customer": "Lucia Eastman",
+  "email": "lucia.eastman@example.com",
+  "placed": "2026-12-01",
+  "placed_time": "06:05 PT",
+  "status": "processing",
+  "method": "international",
+  "carrier": "Northstar Global Post",
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Monterrey, Mexico",
+  "items": [
+   {
+    "sku": "TNT-2455",
+    "name": "Larch Line Hammock Shelter",
+    "qty": 1,
+    "price": 129.0
+   }
+  ],
+  "subtotal": 129.0,
+  "shipping": 19.95,
+  "total": 148.95,
+  "events": []
+ },
+ {
+  "order_id": "LL-48218",
+  "customer": "Leon Eastman",
+  "email": "leon.eastman@example.com",
+  "placed": "2026-11-29",
+  "placed_time": "13:05 PT",
+  "status": "shipped",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP5467257297",
+  "shipped": "2026-11-30",
+  "estimated_delivery": "2026-12-04",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Santa Fe, NM, US",
+  "items": [
+   {
+    "sku": "ACC-9008",
+    "name": "Emberline Isobutane Fuel 450 g",
+    "qty": 2,
+    "price": 9.5
+   }
+  ],
+  "subtotal": 19.0,
+  "shipping": 5.95,
+  "total": 24.95,
+  "events": [
+   {
+    "date": "2026-11-30",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Denver, CO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Santa Fe",
+    "status": "exception",
+    "note": "address problem: unit number missing"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48219",
+  "customer": "Hana Abara",
+  "email": "hana.abara@example.com",
+  "placed": "2026-09-14",
+  "placed_time": "09:35 PT",
+  "status": "delivered",
+  "method": "international",
+  "carrier": "Northstar Global Post",
+  "tracking": "NS067725404US",
+  "shipped": "2026-09-14",
+  "estimated_delivery": null,
+  "delivered": "2026-10-02",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Wellington, New Zealand",
+  "items": [
+   {
+    "sku": "BOT-4499",
+    "name": "Stonebrook Ridgeway Mid Boot (2025 Edition)",
+    "qty": 1,
+    "price": 119.0
+   }
+  ],
+  "subtotal": 119.0,
+  "shipping": 32.95,
+  "total": 151.95,
+  "events": [
+   {
+    "date": "2026-09-14",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-15",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-16",
+    "place": "Spokane, WA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-17",
+    "place": "Reno, NV",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-18",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-21",
+    "place": "Spokane, WA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-22",
+    "place": "Reno, NV",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-23",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-24",
+    "place": "Spokane, WA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-25",
+    "place": "Reno, NV",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-28",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-29",
+    "place": "Spokane, WA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-30",
+    "place": "Reno, NV",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-01",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-02",
+    "place": "Wellington",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-02",
+    "place": "Wellington",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48220",
+  "customer": "Hamza Sorensen",
+  "email": "hamza.sorensen@example.com",
+  "placed": "2026-09-02",
+  "placed_time": "17:50 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP8786148478",
+  "shipped": "2026-09-03",
+  "estimated_delivery": null,
+  "delivered": "2026-09-10",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Bozeman, MT, US",
+  "items": [
+   {
+    "sku": "BOT-4440",
+    "name": "Stonebrook Summit Waterproof Boot Women's",
+    "qty": 1,
+    "price": 229.0
+   },
+   {
+    "sku": "PCK-3057",
+    "name": "Cairnway Kids Trail 15 Pack",
+    "qty": 1,
+    "price": 49.0
+   }
+  ],
+  "subtotal": 278.0,
+  "shipping": 0.0,
+  "total": 278.0,
+  "events": [
+   {
+    "date": "2026-09-03",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-04",
+    "place": "Reno, NV",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-08",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-09",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-10",
+    "place": "Bozeman",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-09-10",
+    "place": "Bozeman",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48221",
+  "customer": "Pavel Nakamura",
+  "email": "pavel.nakamura@example.com",
+  "placed": "2026-10-02",
+  "placed_time": "15:50 PT",
+  "status": "delivered",
+  "method": "express",
+  "carrier": "Bluejay Express",
+  "tracking": "BJX343687587",
+  "shipped": "2026-10-05",
+  "estimated_delivery": null,
+  "delivered": "2026-10-07",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Salt Lake City, UT, US",
+  "items": [
+   {
+    "sku": "PWR-6064",
+    "name": "Brightfen Cell 10K Power Bank (2025 Edition)",
+    "qty": 1,
+    "price": 25.0
+   }
+  ],
+  "subtotal": 25.0,
+  "shipping": 14.95,
+  "total": 39.95,
+  "events": [
+   {
+    "date": "2026-10-05",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-06",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-07",
+    "place": "Salt Lake City",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-07",
+    "place": "Salt Lake City",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48222",
+  "customer": "Yusuf Lemaire",
+  "email": "yusuf.lemaire@example.com",
+  "placed": "2026-09-30",
+  "placed_time": "16:20 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP7785385166",
+  "shipped": "2026-10-01",
+  "estimated_delivery": null,
+  "delivered": "2026-10-07",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Bozeman, MT, US",
+  "items": [
+   {
+    "sku": "CKW-3539",
+    "name": "Emberline Frying Pan 8 in",
+    "qty": 1,
+    "price": 39.0
+   },
+   {
+    "sku": "SLB-2562",
+    "name": "Northhollow Summer Lite 50 Bag",
+    "qty": 1,
+    "price": 99.0
+   },
+   {
+    "sku": "STV-3350",
+    "name": "Cairnway Folding Wood Stove",
+    "qty": 1,
+    "price": 45.0
+   }
+  ],
+  "subtotal": 183.0,
+  "shipping": 0.0,
+  "total": 183.0,
+  "events": [
+   {
+    "date": "2026-10-01",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-02",
+    "place": "Atlanta, GA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-05",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-06",
+    "place": "Salem, OR",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-07",
+    "place": "Bozeman",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-07",
+    "place": "Bozeman",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48223",
+  "customer": "Adrian Yilmaz",
+  "email": "adrian.yilmaz@example.com",
+  "placed": "2026-10-05",
+  "placed_time": "14:35 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP0637796916",
+  "shipped": "2026-10-06",
+  "estimated_delivery": null,
+  "delivered": "2026-10-09",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Missoula, MT, US",
+  "items": [
+   {
+    "sku": "APR-7178",
+    "name": "Sablecrest Insulated Gloves",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "sku": "PWR-6050",
+    "name": "Brightfen Satellite Messenger",
+    "qty": 1,
+    "price": 229.0
+   }
+  ],
+  "subtotal": 274.0,
+  "shipping": 0.0,
+  "total": 274.0,
+  "events": [
+   {
+    "date": "2026-10-06",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-07",
+    "place": "Denver, CO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-08",
+    "place": "Salt Lake City, UT",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-09",
+    "place": "Missoula",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-09",
+    "place": "Missoula",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48224",
+  "customer": "Amara Voss",
+  "email": "amara.voss@example.com",
+  "placed": "2026-11-17",
+  "placed_time": "21:35 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP5526630136",
+  "shipped": "2026-11-18",
+  "estimated_delivery": null,
+  "delivered": "2026-11-25",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Reno, NV, US",
+  "items": [
+   {
+    "sku": "BOT-4471",
+    "name": "Stonebrook Approach Shoe",
+    "qty": 1,
+    "price": 149.0
+   },
+   {
+    "sku": "SLB-2501",
+    "name": "Northhollow Ember 20 Sleeping Bag",
+    "qty": 1,
+    "price": 189.0
+   }
+  ],
+  "subtotal": 338.0,
+  "shipping": 0.0,
+  "total": 338.0,
+  "events": [
+   {
+    "date": "2026-11-18",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-19",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-20",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-23",
+    "place": "Spokane, WA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-24",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-25",
+    "place": "Reno",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-11-25",
+    "place": "Reno",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48225",
+  "customer": "Samir Kaur",
+  "email": "samir.kaur@example.com",
+  "placed": "2026-11-18",
+  "placed_time": "10:50 PT",
+  "status": "shipped",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP5729754168",
+  "shipped": "2026-11-18",
+  "estimated_delivery": "2026-11-27",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Bend, OR, US",
+  "items": [
+   {
+    "sku": "TNT-2041",
+    "name": "Larch Line Summit 3 Tent",
+    "qty": 1,
+    "price": 349.0
+   },
+   {
+    "sku": "TNT-2217",
+    "name": "Cairnway Ridge 3 Tent",
+    "qty": 1,
+    "price": 249.0
+   },
+   {
+    "sku": "WTR-8036",
+    "name": "Quillwater Soft Flask 500 ml",
+    "qty": 1,
+    "price": 19.0
+   }
+  ],
+  "subtotal": 617.0,
+  "shipping": 0.0,
+  "total": 617.0,
+  "events": [
+   {
+    "date": "2026-11-18",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-19",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48226",
+  "customer": "Esther Ishikawa",
+  "email": "esther.ishikawa@example.com",
+  "placed": "2026-11-15",
+  "placed_time": "13:50 PT",
+  "status": "delivered",
+  "method": "express",
+  "carrier": "Bluejay Express",
+  "tracking": "BJX044113685",
+  "shipped": "2026-11-16",
+  "estimated_delivery": null,
+  "delivered": "2026-11-17",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Portland, OR, US",
+  "items": [
+   {
+    "sku": "ACC-9043",
+    "name": "Cairnway Folding Table",
+    "qty": 1,
+    "price": 79.0
+   },
+   {
+    "sku": "LGT-5192",
+    "name": "Glowmoss Bike and Camp Light",
+    "qty": 2,
+    "price": 29.0
+   }
+  ],
+  "subtotal": 137.0,
+  "shipping": 14.95,
+  "total": 151.95,
+  "events": [
+   {
+    "date": "2026-11-16",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-17",
+    "place": "Portland",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-11-17",
+    "place": "Portland",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48227",
+  "customer": "Callum Chandra",
+  "email": "callum.chandra@example.com",
+  "placed": "2026-10-19",
+  "placed_time": "15:35 PT",
+  "status": "returned",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP3575122734",
+  "shipped": "2026-10-20",
+  "estimated_delivery": null,
+  "delivered": "2026-10-27",
+  "returned": "2026-11-03",
+  "cancelled": null,
+  "destination": "Portland, OR, US",
+  "items": [
+   {
+    "sku": "CKW-3539",
+    "name": "Emberline Frying Pan 8 in",
+    "qty": 1,
+    "price": 39.0
+   }
+  ],
+  "subtotal": 39.0,
+  "shipping": 5.95,
+  "total": 44.95,
+  "events": [
+   {
+    "date": "2026-10-20",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-21",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-22",
+    "place": "Dallas, TX",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-23",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-26",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-27",
+    "place": "Portland",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-27",
+    "place": "Portland",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48228",
+  "customer": "Ezra Keane",
+  "email": "ezra.keane@example.com",
+  "placed": "2026-11-28",
+  "placed_time": "11:20 PT",
+  "status": "shipped",
+  "method": "express",
+  "carrier": "Bluejay Express",
+  "tracking": "BJX678398281",
+  "shipped": "2026-11-30",
+  "estimated_delivery": "2026-12-02",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Spokane, WA, US",
+  "items": [
+   {
+    "sku": "BOT-4415",
+    "name": "Stonebrook Ridgeway Mid Boot",
+    "qty": 1,
+    "price": 169.0
+   },
+   {
+    "sku": "BOT-4471",
+    "name": "Stonebrook Approach Shoe",
+    "qty": 1,
+    "price": 149.0
+   }
+  ],
+  "subtotal": 318.0,
+  "shipping": 14.95,
+  "total": 332.95,
+  "events": [
+   {
+    "date": "2026-11-30",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Reno, NV",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48229",
+  "customer": "Teodor Wakefield",
+  "email": "teodor.wakefield@example.com",
+  "placed": "2026-11-25",
+  "placed_time": "12:50 PT",
+  "status": "shipped",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP5298053376",
+  "shipped": "2026-11-25",
+  "estimated_delivery": "2026-12-02",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Fort Collins, CO, US",
+  "items": [
+   {
+    "sku": "BOT-4421",
+    "name": "Stonebrook Ridgeway Mid Boot Women's",
+    "qty": 1,
+    "price": 169.0
+   },
+   {
+    "sku": "LGT-5164",
+    "name": "Glowmoss Solar Lantern",
+    "qty": 1,
+    "price": 39.0
+   }
+  ],
+  "subtotal": 208.0,
+  "shipping": 0.0,
+  "total": 208.0,
+  "events": [
+   {
+    "date": "2026-11-25",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-27",
+    "place": "Atlanta, GA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-30",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48230",
+  "customer": "Tamsin Ebner",
+  "email": "tamsin.ebner@example.com",
+  "placed": "2026-11-27",
+  "placed_time": "15:20 PT",
+  "status": "shipped",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP2565215090",
+  "shipped": "2026-11-30",
+  "estimated_delivery": "2026-12-03",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Boston, MA, US",
+  "items": [
+   {
+    "sku": "CKW-3564",
+    "name": "Quillwater Collapsible Sink 10L",
+    "qty": 1,
+    "price": 19.0
+   }
+  ],
+  "subtotal": 19.0,
+  "shipping": 5.95,
+  "total": 24.95,
+  "events": [
+   {
+    "date": "2026-11-30",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Denver, CO",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48231",
+  "customer": "Silas Wakefield",
+  "email": "silas.wakefield@example.com",
+  "placed": "2026-10-15",
+  "placed_time": "06:35 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP1239446782",
+  "shipped": "2026-10-15",
+  "estimated_delivery": null,
+  "delivered": "2026-10-21",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Denver, CO, US",
+  "items": [
+   {
+    "sku": "APR-7150",
+    "name": "Sablecrest Trail Pants",
+    "qty": 1,
+    "price": 79.0
+   },
+   {
+    "sku": "PCK-3050",
+    "name": "Cairnway Hydration Vest 12",
+    "qty": 1,
+    "price": 79.0
+   },
+   {
+    "sku": "PWR-6008",
+    "name": "Brightfen Cell 20K Power Bank",
+    "qty": 1,
+    "price": 59.0
+   }
+  ],
+  "subtotal": 217.0,
+  "shipping": 0.0,
+  "total": 217.0,
+  "events": [
+   {
+    "date": "2026-10-15",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-16",
+    "place": "Salt Lake City, UT",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-19",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-20",
+    "place": "Salem, OR",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-21",
+    "place": "Denver",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-21",
+    "place": "Denver",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48232",
+  "customer": "Quinn Bergstrom",
+  "email": "quinn.bergstrom@example.com",
+  "placed": "2026-10-16",
+  "placed_time": "18:35 PT",
+  "status": "returned",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP6570492372",
+  "shipped": "2026-10-19",
+  "estimated_delivery": null,
+  "delivered": "2026-10-26",
+  "returned": "2026-10-30",
+  "cancelled": null,
+  "destination": "Tacoma, WA, US",
+  "items": [
+   {
+    "sku": "BOT-4471",
+    "name": "Stonebrook Approach Shoe",
+    "qty": 1,
+    "price": 149.0
+   },
+   {
+    "sku": "PCK-3015",
+    "name": "Larch Line Ridgeline 50 Pack",
+    "qty": 1,
+    "price": 229.0
+   }
+  ],
+  "subtotal": 378.0,
+  "shipping": 0.0,
+  "total": 378.0,
+  "events": [
+   {
+    "date": "2026-10-19",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-20",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-21",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-22",
+    "place": "Salem, OR",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-23",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-26",
+    "place": "Tacoma",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-26",
+    "place": "Tacoma",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48233",
+  "customer": "Zofia Bergstrom",
+  "email": "zofia.bergstrom@example.com",
+  "placed": "2026-09-23",
+  "placed_time": "19:05 PT",
+  "status": "returned",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP9131770836",
+  "shipped": "2026-09-24",
+  "estimated_delivery": null,
+  "delivered": "2026-10-01",
+  "returned": "2026-10-16",
+  "cancelled": null,
+  "destination": "Denver, CO, US",
+  "items": [
+   {
+    "sku": "APR-7129",
+    "name": "Sablecrest Grid Fleece Midlayer",
+    "qty": 1,
+    "price": 89.0
+   },
+   {
+    "sku": "APR-7192",
+    "name": "Sablecrest Expedition Parka",
+    "qty": 1,
+    "price": 299.0
+   },
+   {
+    "sku": "PWR-6050",
+    "name": "Brightfen Satellite Messenger",
+    "qty": 1,
+    "price": 229.0
+   }
+  ],
+  "subtotal": 617.0,
+  "shipping": 0.0,
+  "total": 617.0,
+  "events": [
+   {
+    "date": "2026-09-24",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-25",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-28",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-29",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-30",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-01",
+    "place": "Denver",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-01",
+    "place": "Denver",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48234",
+  "customer": "Dante Barros",
+  "email": "dante.barros@example.com",
+  "placed": "2026-11-14",
+  "placed_time": "06:05 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP4329300893",
+  "shipped": "2026-11-16",
+  "estimated_delivery": null,
+  "delivered": "2026-11-23",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Asheville, NC, US",
+  "items": [
+   {
+    "sku": "LGT-5185",
+    "name": "Glowmoss Spare Battery Cartridge",
+    "qty": 1,
+    "price": 19.0
+   },
+   {
+    "sku": "SLB-2524",
+    "name": "Larch Line Kids Camp Bag",
+    "qty": 1,
+    "price": 69.0
+   }
+  ],
+  "subtotal": 88.0,
+  "shipping": 0.0,
+  "total": 88.0,
+  "events": [
+   {
+    "date": "2026-11-16",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-17",
+    "place": "Denver, CO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-18",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-19",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-20",
+    "place": "Denver, CO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-23",
+    "place": "Asheville",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-11-23",
+    "place": "Asheville",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48235",
+  "customer": "Rafael Corrigan",
+  "email": "rafael.corrigan@example.com",
+  "placed": "2026-11-28",
+  "placed_time": "10:20 PT",
+  "status": "shipped",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP8851342487",
+  "shipped": "2026-11-30",
+  "estimated_delivery": "2026-12-03",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Boston, MA, US",
+  "items": [
+   {
+    "sku": "PAD-2648",
+    "name": "Cairnway Foam Sit Pad",
+    "qty": 2,
+    "price": 19.0
+   }
+  ],
+  "subtotal": 38.0,
+  "shipping": 5.95,
+  "total": 43.95,
+  "events": [
+   {
+    "date": "2026-11-30",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48236",
+  "customer": "Marisol Quintero",
+  "email": "marisol.quintero@example.com",
+  "placed": "2026-12-01",
+  "placed_time": "19:05 PT",
+  "status": "processing",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Ann Arbor, MI, US",
+  "items": [
+   {
+    "sku": "SLB-2578",
+    "name": "Northhollow Ember 20 Long Sleeping Bag",
+    "qty": 1,
+    "price": 199.0
+   }
+  ],
+  "subtotal": 199.0,
+  "shipping": 0.0,
+  "total": 199.0,
+  "events": []
+ },
+ {
+  "order_id": "LL-48237",
+  "customer": "Paloma Arnaud",
+  "email": "paloma.arnaud@example.com",
+  "placed": "2026-12-01",
+  "placed_time": "10:35 PT",
+  "status": "processing",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Bozeman, MT, US",
+  "items": [
+   {
+    "sku": "APR-7129",
+    "name": "Sablecrest Grid Fleece Midlayer",
+    "qty": 1,
+    "price": 89.0
+   }
+  ],
+  "subtotal": 89.0,
+  "shipping": 0.0,
+  "total": 89.0,
+  "events": []
+ },
+ {
+  "order_id": "LL-48238",
+  "customer": "Sanna Ueda",
+  "email": "sanna.ueda@example.com",
+  "placed": "2026-11-23",
+  "placed_time": "12:50 PT",
+  "status": "cancelled",
+  "method": "standard",
+  "carrier": null,
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": "2026-11-23",
+  "destination": "Asheville, NC, US",
+  "items": [
+   {
+    "sku": "APR-7129",
+    "name": "Sablecrest Grid Fleece Midlayer",
+    "qty": 1,
+    "price": 89.0
+   },
+   {
+    "sku": "APR-7178",
+    "name": "Sablecrest Insulated Gloves",
+    "qty": 1,
+    "price": 45.0
+   },
+   {
+    "sku": "BOT-4452",
+    "name": "Stonebrook Trail Runner 2",
+    "qty": 1,
+    "price": 129.0
+   }
+  ],
+  "subtotal": 263.0,
+  "shipping": 0.0,
+  "total": 263.0,
+  "events": []
+ },
+ {
+  "order_id": "LL-48239",
+  "customer": "Odette Zamora",
+  "email": "odette.zamora@example.com",
+  "placed": "2026-10-12",
+  "placed_time": "21:35 PT",
+  "status": "returned",
+  "method": "international",
+  "carrier": "Northstar Global Post",
+  "tracking": "NS015471275US",
+  "shipped": "2026-10-13",
+  "estimated_delivery": null,
+  "delivered": "2026-10-28",
+  "returned": "2026-11-04",
+  "cancelled": null,
+  "destination": "Edinburgh, United Kingdom",
+  "items": [
+   {
+    "sku": "LGT-5192",
+    "name": "Glowmoss Bike and Camp Light",
+    "qty": 1,
+    "price": 29.0
+   },
+   {
+    "sku": "WTR-8029",
+    "name": "Quillwater Insulated Bottle 750 ml",
+    "qty": 1,
+    "price": 32.0
+   }
+  ],
+  "subtotal": 61.0,
+  "shipping": 27.95,
+  "total": 88.95,
+  "events": [
+   {
+    "date": "2026-10-13",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-14",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-15",
+    "place": "Salt Lake City, UT",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-16",
+    "place": "Atlanta, GA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-19",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-20",
+    "place": "Salt Lake City, UT",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-21",
+    "place": "Atlanta, GA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-22",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-23",
+    "place": "Salt Lake City, UT",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-26",
+    "place": "Atlanta, GA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-27",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-28",
+    "place": "Edinburgh",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-28",
+    "place": "Edinburgh",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48240",
+  "customer": "Lars Garnier",
+  "email": "lars.garnier@example.com",
+  "placed": "2026-11-05",
+  "placed_time": "06:50 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP5110974110",
+  "shipped": "2026-11-05",
+  "estimated_delivery": null,
+  "delivered": "2026-11-13",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Asheville, NC, US",
+  "items": [
+   {
+    "sku": "APR-7129",
+    "name": "Sablecrest Grid Fleece Midlayer",
+    "qty": 1,
+    "price": 89.0
+   }
+  ],
+  "subtotal": 89.0,
+  "shipping": 0.0,
+  "total": 89.0,
+  "events": [
+   {
+    "date": "2026-11-05",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-06",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-09",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-10",
+    "place": "Salem, OR",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-11",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-12",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-13",
+    "place": "Asheville",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-11-13",
+    "place": "Asheville",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48241",
+  "customer": "Tamsin Ishikawa",
+  "email": "tamsin.ishikawa@example.com",
+  "placed": "2026-10-16",
+  "placed_time": "12:35 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP9796155290",
+  "shipped": "2026-10-16",
+  "estimated_delivery": null,
+  "delivered": "2026-10-26",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Bozeman, MT, US",
+  "items": [
+   {
+    "sku": "TNT-2455",
+    "name": "Larch Line Hammock Shelter",
+    "qty": 1,
+    "price": 129.0
+   }
+  ],
+  "subtotal": 129.0,
+  "shipping": 0.0,
+  "total": 129.0,
+  "events": [
+   {
+    "date": "2026-10-16",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-19",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-20",
+    "place": "Columbus, OH",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-21",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-22",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-23",
+    "place": "Columbus, OH",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-26",
+    "place": "Bozeman",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-26",
+    "place": "Bozeman",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48242",
+  "customer": "Elif Lucero",
+  "email": "elif.lucero@example.com",
+  "placed": "2026-10-19",
+  "placed_time": "12:05 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP5621641267",
+  "shipped": "2026-10-19",
+  "estimated_delivery": null,
+  "delivered": "2026-10-26",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Sacramento, CA, US",
+  "items": [
+   {
+    "sku": "STV-3350",
+    "name": "Cairnway Folding Wood Stove",
+    "qty": 1,
+    "price": 45.0
+   }
+  ],
+  "subtotal": 45.0,
+  "shipping": 5.95,
+  "total": 50.95,
+  "events": [
+   {
+    "date": "2026-10-19",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-20",
+    "place": "Atlanta, GA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-21",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-22",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-23",
+    "place": "Atlanta, GA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-26",
+    "place": "Sacramento",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-26",
+    "place": "Sacramento",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48243",
+  "customer": "Lucia Petrov",
+  "email": "lucia.petrov@example.com",
+  "placed": "2026-10-20",
+  "placed_time": "13:05 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP5430732735",
+  "shipped": "2026-10-21",
+  "estimated_delivery": null,
+  "delivered": "2026-10-28",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Reno, NV, US",
+  "items": [
+   {
+    "sku": "LGT-5129",
+    "name": "Glowmoss Hearth Lantern",
+    "qty": 1,
+    "price": 49.0
+   },
+   {
+    "sku": "TNT-2240",
+    "name": "Cairnway Alpine 2 Tent",
+    "qty": 1,
+    "price": 489.0
+   }
+  ],
+  "subtotal": 538.0,
+  "shipping": 0.0,
+  "total": 538.0,
+  "events": [
+   {
+    "date": "2026-10-21",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-22",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-23",
+    "place": "Atlanta, GA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-26",
+    "place": "Reno, NV",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-27",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-28",
+    "place": "Reno",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-28",
+    "place": "Reno",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48244",
+  "customer": "Quinn Abara",
+  "email": "quinn.abara@example.com",
+  "placed": "2026-12-01",
+  "placed_time": "11:50 PT",
+  "status": "processing",
+  "method": "express",
+  "carrier": "Bluejay Express",
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Bend, OR, US",
+  "items": [
+   {
+    "sku": "APR-7185",
+    "name": "Sablecrest Sun Hoodie",
+    "qty": 1,
+    "price": 55.0
+   },
+   {
+    "sku": "PCK-3008",
+    "name": "Larch Line Trailhead 18 Daypack",
+    "qty": 1,
+    "price": 69.0
+   },
+   {
+    "sku": "TNT-2217",
+    "name": "Cairnway Ridge 3 Tent",
+    "qty": 1,
+    "price": 249.0
+   }
+  ],
+  "subtotal": 373.0,
+  "shipping": 14.95,
+  "total": 387.95,
+  "events": []
+ },
+ {
+  "order_id": "LL-48245",
+  "customer": "Vera Calloway",
+  "email": "vera.calloway@example.com",
+  "placed": "2026-10-18",
+  "placed_time": "19:05 PT",
+  "status": "delivered",
+  "method": "express",
+  "carrier": "Bluejay Express",
+  "tracking": "BJX473893530",
+  "shipped": "2026-10-19",
+  "estimated_delivery": null,
+  "delivered": "2026-10-20",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Asheville, NC, US",
+  "items": [
+   {
+    "sku": "CKW-3558",
+    "name": "Emberline Trail Coffee Press",
+    "qty": 1,
+    "price": 24.0
+   }
+  ],
+  "subtotal": 24.0,
+  "shipping": 14.95,
+  "total": 38.95,
+  "events": [
+   {
+    "date": "2026-10-19",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-20",
+    "place": "Asheville",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-20",
+    "place": "Asheville",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48246",
+  "customer": "Hana Delacroix",
+  "email": "hana.delacroix@example.com",
+  "placed": "2026-11-03",
+  "placed_time": "19:20 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP5285936921",
+  "shipped": "2026-11-04",
+  "estimated_delivery": null,
+  "delivered": "2026-11-10",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Madison, WI, US",
+  "items": [
+   {
+    "sku": "PCK-3015",
+    "name": "Larch Line Ridgeline 50 Pack",
+    "qty": 1,
+    "price": 229.0
+   }
+  ],
+  "subtotal": 229.0,
+  "shipping": 0.0,
+  "total": 229.0,
+  "events": [
+   {
+    "date": "2026-11-04",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-05",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-06",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-09",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-10",
+    "place": "Madison",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-11-10",
+    "place": "Madison",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48247",
+  "customer": "Selin Corrigan",
+  "email": "selin.corrigan@example.com",
+  "placed": "2026-09-22",
+  "placed_time": "12:50 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP1745451928",
+  "shipped": "2026-09-22",
+  "estimated_delivery": null,
+  "delivered": "2026-09-28",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Boulder, CO, US",
+  "items": [
+   {
+    "sku": "BOT-4440",
+    "name": "Stonebrook Summit Waterproof Boot Women's",
+    "qty": 1,
+    "price": 229.0
+   },
+   {
+    "sku": "SLB-2533",
+    "name": "Cairnway Rectangular Camp Bag",
+    "qty": 1,
+    "price": 89.0
+   },
+   {
+    "sku": "SLB-2550",
+    "name": "Sablecrest Expedition -20 Sleeping Bag",
+    "qty": 1,
+    "price": 399.0
+   }
+  ],
+  "subtotal": 717.0,
+  "shipping": 0.0,
+  "total": 717.0,
+  "events": [
+   {
+    "date": "2026-09-22",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-23",
+    "place": "Columbus, OH",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-24",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-25",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-28",
+    "place": "Boulder",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-09-28",
+    "place": "Boulder",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48248",
+  "customer": "Paloma Yilmaz",
+  "email": "paloma.yilmaz@example.com",
+  "placed": "2026-10-17",
+  "placed_time": "19:05 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP3159896851",
+  "shipped": "2026-10-19",
+  "estimated_delivery": null,
+  "delivered": "2026-10-26",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Austin, TX, US",
+  "items": [
+   {
+    "sku": "BOT-4433",
+    "name": "Stonebrook Summit Waterproof Boot",
+    "qty": 1,
+    "price": 229.0
+   },
+   {
+    "sku": "CKW-3533",
+    "name": "Cairnway Family Cook Set",
+    "qty": 1,
+    "price": 89.0
+   }
+  ],
+  "subtotal": 318.0,
+  "shipping": 0.0,
+  "total": 318.0,
+  "events": [
+   {
+    "date": "2026-10-19",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-20",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-21",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-22",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-23",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-26",
+    "place": "Austin",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-26",
+    "place": "Austin",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48249",
+  "customer": "Farah Zielinski",
+  "email": "farah.zielinski@example.com",
+  "placed": "2026-11-22",
+  "placed_time": "10:35 PT",
+  "status": "shipped",
+  "method": "international",
+  "carrier": "Northstar Global Post",
+  "tracking": "NS802593338US",
+  "shipped": "2026-11-23",
+  "estimated_delivery": "2026-12-10",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Calgary, Canada",
+  "items": [
+   {
+    "sku": "PWR-6057",
+    "name": "Brightfen USB-C Cable Kit",
+    "qty": 2,
+    "price": 15.0
+   }
+  ],
+  "subtotal": 30.0,
+  "shipping": 19.95,
+  "total": 49.95,
+  "events": [
+   {
+    "date": "2026-11-23",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-24",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-25",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-27",
+    "place": "Columbus, OH",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-30",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Calgary",
+    "status": "exception",
+    "note": "address problem: unit number missing"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48250",
+  "customer": "Mira Lindholm",
+  "email": "mira.lindholm@example.com",
+  "placed": "2026-10-08",
+  "placed_time": "15:50 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP2541842741",
+  "shipped": "2026-10-09",
+  "estimated_delivery": null,
+  "delivered": "2026-10-16",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Spokane, WA, US",
+  "items": [
+   {
+    "sku": "ACC-9057",
+    "name": "Sablecrest Gaiters",
+    "qty": 1,
+    "price": 39.0
+   },
+   {
+    "sku": "CKW-3551",
+    "name": "Cairnway Camp Kitchen Utensil Kit",
+    "qty": 2,
+    "price": 29.0
+   }
+  ],
+  "subtotal": 97.0,
+  "shipping": 0.0,
+  "total": 97.0,
+  "events": [
+   {
+    "date": "2026-10-09",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-10-12",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-13",
+    "place": "Salt Lake City, UT",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-14",
+    "place": "Salem, OR",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-15",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-16",
+    "place": "Spokane",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-16",
+    "place": "Spokane",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48251",
+  "customer": "Samir Rahman",
+  "email": "samir.rahman@example.com",
+  "placed": "2026-11-25",
+  "placed_time": "13:05 PT",
+  "status": "shipped",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP8054823965",
+  "shipped": "2026-11-27",
+  "estimated_delivery": "2026-12-04",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Portland, OR, US",
+  "items": [
+   {
+    "sku": "APR-7115",
+    "name": "Larch Line Featherline Down Jacket",
+    "qty": 1,
+    "price": 199.0
+   },
+   {
+    "sku": "PCK-3099",
+    "name": "Sablecrest Alpine 35 Pack",
+    "qty": 1,
+    "price": 179.0
+   },
+   {
+    "sku": "STV-3325",
+    "name": "Emberline Twin Burner Camp Stove",
+    "qty": 1,
+    "price": 149.0
+   }
+  ],
+  "subtotal": 527.0,
+  "shipping": 0.0,
+  "total": 527.0,
+  "events": [
+   {
+    "date": "2026-11-27",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-30",
+    "place": "Dallas, TX",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Sacramento, CA",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48252",
+  "customer": "Colm Alvarez",
+  "email": "colm.alvarez@example.com",
+  "placed": "2026-09-07",
+  "placed_time": "08:20 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP3780546960",
+  "shipped": "2026-09-08",
+  "estimated_delivery": null,
+  "delivered": "2026-09-15",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Bozeman, MT, US",
+  "items": [
+   {
+    "sku": "ACC-9057",
+    "name": "Sablecrest Gaiters",
+    "qty": 1,
+    "price": 39.0
+   }
+  ],
+  "subtotal": 39.0,
+  "shipping": 5.95,
+  "total": 44.95,
+  "events": [
+   {
+    "date": "2026-09-08",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-09",
+    "place": "Reno, NV",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-10",
+    "place": "Columbus, OH",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-11",
+    "place": "Atlanta, GA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-14",
+    "place": "Reno, NV",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-15",
+    "place": "Bozeman",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-09-15",
+    "place": "Bozeman",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48253",
+  "customer": "Hamza Voss",
+  "email": "hamza.voss@example.com",
+  "placed": "2026-11-11",
+  "placed_time": "12:20 PT",
+  "status": "cancelled",
+  "method": "standard",
+  "carrier": null,
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": "2026-11-11",
+  "destination": "Denver, CO, US",
+  "items": [
+   {
+    "sku": "LGT-5122",
+    "name": "Glowmoss Firefly Kids Headlamp",
+    "qty": 2,
+    "price": 19.0
+   },
+   {
+    "sku": "PWR-6001",
+    "name": "Brightfen Cell 10K Power Bank",
+    "qty": 1,
+    "price": 39.0
+   },
+   {
+    "sku": "SLB-2578",
+    "name": "Northhollow Ember 20 Long Sleeping Bag",
+    "qty": 1,
+    "price": 199.0
+   }
+  ],
+  "subtotal": 276.0,
+  "shipping": 0.0,
+  "total": 276.0,
+  "events": []
+ },
+ {
+  "order_id": "LL-48254",
+  "customer": "Isaac Moreau",
+  "email": "isaac.moreau@example.com",
+  "placed": "2026-09-27",
+  "placed_time": "08:50 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP9856603510",
+  "shipped": "2026-09-28",
+  "estimated_delivery": null,
+  "delivered": "2026-10-01",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Eugene, OR, US",
+  "items": [
+   {
+    "sku": "CKW-3539",
+    "name": "Emberline Frying Pan 8 in",
+    "qty": 1,
+    "price": 39.0
+   }
+  ],
+  "subtotal": 39.0,
+  "shipping": 5.95,
+  "total": 44.95,
+  "events": [
+   {
+    "date": "2026-09-28",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-29",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-30",
+    "place": "Denver, CO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-10-01",
+    "place": "Eugene",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-10-01",
+    "place": "Eugene",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48255",
+  "customer": "Silas Schaefer",
+  "email": "silas.schaefer@example.com",
+  "placed": "2026-09-20",
+  "placed_time": "15:35 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP4341501466",
+  "shipped": "2026-09-21",
+  "estimated_delivery": null,
+  "delivered": "2026-09-25",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Asheville, NC, US",
+  "items": [
+   {
+    "sku": "PWR-6057",
+    "name": "Brightfen USB-C Cable Kit",
+    "qty": 1,
+    "price": 15.0
+   },
+   {
+    "sku": "TNT-2041",
+    "name": "Larch Line Summit 3 Tent",
+    "qty": 1,
+    "price": 349.0
+   }
+  ],
+  "subtotal": 364.0,
+  "shipping": 0.0,
+  "total": 364.0,
+  "events": [
+   {
+    "date": "2026-09-21",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-22",
+    "place": "Columbus, OH",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-23",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-24",
+    "place": "Denver, CO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-25",
+    "place": "Asheville",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-09-25",
+    "place": "Asheville",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48256",
+  "customer": "Tobias Dahl",
+  "email": "tobias.dahl@example.com",
+  "placed": "2026-09-16",
+  "placed_time": "15:50 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP8421386907",
+  "shipped": "2026-09-17",
+  "estimated_delivery": null,
+  "delivered": "2026-09-23",
+  "returned": null,
+  "cancelled": null,
+  "destination": "San Diego, CA, US",
+  "items": [
+   {
+    "sku": "APR-7108",
+    "name": "Sablecrest Gale Shell Jacket Women's",
+    "qty": 1,
+    "price": 189.0
+   }
+  ],
+  "subtotal": 189.0,
+  "shipping": 0.0,
+  "total": 189.0,
+  "events": [
+   {
+    "date": "2026-09-17",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-18",
+    "place": "Spokane, WA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-21",
+    "place": "Reno, NV",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-22",
+    "place": "Salt Lake City, UT",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-23",
+    "place": "San Diego",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-09-23",
+    "place": "San Diego",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48257",
+  "customer": "Colm Valdez",
+  "email": "colm.valdez@example.com",
+  "placed": "2026-09-16",
+  "placed_time": "07:50 PT",
+  "status": "delivered",
+  "method": "standard",
+  "carrier": "Pinecrest Parcel",
+  "tracking": "PP4152971440",
+  "shipped": "2026-09-16",
+  "estimated_delivery": null,
+  "delivered": "2026-09-24",
+  "returned": null,
+  "cancelled": null,
+  "destination": "Duluth, MN, US",
+  "items": [
+   {
+    "sku": "PWR-6029",
+    "name": "Brightfen Power Station 300",
+    "qty": 1,
+    "price": 249.0
+   }
+  ],
+  "subtotal": 249.0,
+  "shipping": 0.0,
+  "total": 249.0,
+  "events": [
+   {
+    "date": "2026-09-16",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-17",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-18",
+    "place": "Dallas, TX",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-21",
+    "place": "Pittsburgh, PA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-22",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-23",
+    "place": "Dallas, TX",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-24",
+    "place": "Duluth",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-09-24",
+    "place": "Duluth",
+    "status": "delivered"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48258",
+  "customer": "Chidi Castillo",
+  "email": "chidi.castillo@example.com",
+  "placed": "2026-11-20",
+  "placed_time": "17:05 PT",
+  "status": "cancelled",
+  "method": "standard",
+  "carrier": null,
+  "tracking": null,
+  "shipped": null,
+  "estimated_delivery": null,
+  "delivered": null,
+  "returned": null,
+  "cancelled": "2026-11-20",
+  "destination": "Tacoma, WA, US",
+  "items": [
+   {
+    "sku": "LGT-5129",
+    "name": "Glowmoss Hearth Lantern",
+    "qty": 1,
+    "price": 49.0
+   },
+   {
+    "sku": "PCK-3064",
+    "name": "Sablecrest Expedition 80 Pack",
+    "qty": 1,
+    "price": 329.0
+   }
+  ],
+  "subtotal": 378.0,
+  "shipping": 0.0,
+  "total": 378.0,
+  "events": []
+ },
+ {
+  "order_id": "LL-48259",
+  "customer": "Hana Sandoval",
+  "email": "hana.sandoval@example.com",
+  "placed": "2026-11-23",
+  "placed_time": "21:35 PT",
+  "status": "shipped",
+  "method": "international",
+  "carrier": "Northstar Global Post",
+  "tracking": "NS513749263US",
+  "shipped": "2026-11-24",
+  "estimated_delivery": "2026-12-07",
+  "delivered": null,
+  "returned": null,
+  "cancelled": null,
+  "destination": "Wellington, New Zealand",
+  "items": [
+   {
+    "sku": "STV-3310",
+    "name": "Emberline Spark 2 Stove",
+    "qty": 1,
+    "price": 54.0
+   }
+  ],
+  "subtotal": 54.0,
+  "shipping": 32.95,
+  "total": 86.95,
+  "events": [
+   {
+    "date": "2026-11-24",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-11-25",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-27",
+    "place": "Columbus, OH",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-11-30",
+    "place": "Chicago, IL",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-12-01",
+    "place": "Minneapolis, MN",
+    "status": "in_transit"
+   }
+  ]
+ },
+ {
+  "order_id": "LL-48260",
+  "customer": "Ezra Varga",
+  "email": "ezra.varga@example.com",
+  "placed": "2026-09-02",
+  "placed_time": "11:35 PT",
+  "status": "returned",
+  "method": "international",
+  "carrier": "Northstar Global Post",
+  "tracking": "NS702072062US",
+  "shipped": "2026-09-02",
+  "estimated_delivery": null,
+  "delivered": "2026-09-15",
+  "returned": "2026-09-28",
+  "cancelled": null,
+  "destination": "Utrecht, Netherlands",
+  "items": [
+   {
+    "sku": "ACC-9022",
+    "name": "Cairnway Aluminum Trekking Poles",
+    "qty": 1,
+    "price": 69.0
+   }
+  ],
+  "subtotal": 69.0,
+  "shipping": 27.95,
+  "total": 96.95,
+  "events": [
+   {
+    "date": "2026-09-02",
+    "place": "Quarry Falls, OR",
+    "status": "label_created"
+   },
+   {
+    "date": "2026-09-03",
+    "place": "Spokane, WA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-04",
+    "place": "Dallas, TX",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-08",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-09",
+    "place": "Spokane, WA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-10",
+    "place": "Dallas, TX",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-11",
+    "place": "Kansas City, MO",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-14",
+    "place": "Spokane, WA",
+    "status": "in_transit"
+   },
+   {
+    "date": "2026-09-15",
+    "place": "Utrecht",
+    "status": "out_for_delivery"
+   },
+   {
+    "date": "2026-09-15",
+    "place": "Utrecht",
+    "status": "delivered"
+   }
+  ]
+ }
+]

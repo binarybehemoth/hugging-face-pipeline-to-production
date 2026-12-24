@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self' blob:; style-src 'self' 'unsafe-inline';
+    script-src 'self' blob: 'unsafe-inline' 'wasm-unsafe-eval'">
+  <title>Ticket Router Demo</title>
+  <style>
+    body { font: 16px Arial, sans-serif; margin: 1em 2em; }
+    textarea { width: 100%; height: 3.5em; font-size: 16px; }
+    #result { white-space: pre; font: 16px monospace; }
+  </style>
+  <script type="importmap">
+    { "imports": { "@huggingface/transformers":
+                   "./lib/transformers.min.js" } }
+  </script>
+  <script type="module">
+    import { start } from "./app.js";
+    navigator.serviceWorker?.register("./sw.js");   // exercise 4
+    start();
+  </script>
+</head>
+<body>
+  <h2>Larch &amp; Lantern: which queue gets this ticket?</h2>
+  <p id="status">Loading the router (83 MB on the first visit)</p>
+  <textarea id="ticket">where is my stuff??</textarea>
+  <button id="route" disabled>Route</button>
+  <p id="result"></p>
+  <p id="timing"></p>
+</body>
+</html>

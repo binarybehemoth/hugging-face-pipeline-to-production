@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Two tickets, one similarity</title>
+  <script type="importmap">
+  { "imports": { "@huggingface/transformers":
+  "https://cdn.jsdelivr.net/npm/@huggingface/transformers@=4.3.2"
+  } }
+  </script>
+  <script type="module">
+    import { pipeline, cos_sim } from "@huggingface/transformers";
+
+    const $ = (id) => document.getElementById(id);
+    const embed = await pipeline("feature-extraction",
+      "Xenova/all-MiniLM-L6-v2", { dtype: "q8" });
+    $("go").disabled = false;
+    $("go").onclick = async () => {
+      const v = await embed([$("a").value, $("b").value],
+                            { pooling: "mean", normalize: true });
+      const [x, y] = v.tolist();
+      $("result").textContent =
+        `cosine similarity ${cos_sim(x, y).toFixed(3)}`;
+    };
+  </script>
+</head>
+<body>
+  <textarea id="a"></textarea>
+  <textarea id="b"></textarea>
+  <button id="go" disabled>Compare</button>
+  <p id="result"></p>
+</body>
+</html>

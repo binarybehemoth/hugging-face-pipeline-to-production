@@ -1,0 +1,5 @@
+{"model": "Qwen/Qwen3-0.6B",
+ "endpointUrl": "http://127.0.0.1:21640",
+ "servers": [{"type": "stdio", "command": "python",
+              "args": ["../ch63/order_desk_mcp.py"],
+              "allowed_tools": ["get_order", "track_parcel"]}]}

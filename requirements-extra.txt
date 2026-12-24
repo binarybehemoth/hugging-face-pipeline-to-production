@@ -1,0 +1,16 @@
+# Libraries that single chapters import, beyond requirements.txt (versions of December 2026).
+# Install after requirements.txt:  pip install -r requirements-extra.txt
+jiwer==4.0.0                  # word error rate (Chapters 23, 41, 50, 72)
+rank-bm25==0.2.2              # keyword retrieval (Chapter 26)
+seqeval==1.2.2                # entity scores (Chapters 40, 50)
+rouge-score==0.1.2            # overlap scores (Chapters 40, 44, 50)
+sacrebleu==2.6.0              # overlap scores (Chapter 50)
+chronos-forecasting==3.0.0    # time series (Chapter 30)
+duckdb==2.0.1                 # SQL over Parquet (Chapter 33)
+optuna==5.1.0                 # hyperparameter search (Chapter 39)
+setfit==1.2.0                 # few-shot classification (Chapter 48)
+tensorboard==2.22.0           # training logs (Chapter 49)
+torchao==0.18.0               # quantization (Chapter 52)
+openvino==2026.5.1            # Intel back end (Chapter 54)
+spaces==0.53.0                # ZeroGPU decorator, local runs (Chapters 61, 74)
+pytest==9.2.0                 # the tests of lantern

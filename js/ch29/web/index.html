@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Ticket mood, in your browser</title>
+  <style>
+    body { font: 18px sans-serif; max-width: 36em;
+           margin: 0; padding: 0.2em 1em; }
+    textarea { width: 100%; height: 4.5em; font: inherit;
+               box-sizing: border-box; }
+    #result { font-weight: bold; }
+  </style>
+  <script type="importmap">
+  { "imports": { "@huggingface/transformers":
+  "https://cdn.jsdelivr.net/npm/@huggingface/transformers@=4.3.2"
+  } }
+  </script>
+  <script type="module">
+    import { pipeline, env } from "@huggingface/transformers";
+
+    const $ = (id) => document.getElementById(id);
+    const since = (t) => performance.now() - t;
+    const t0 = performance.now();
+    const classify = await pipeline("text-classification",
+      "Xenova/distilbert-base-uncased-finetuned-sst-2-english",
+      { dtype: "q8" });
+    $("status").textContent = "Model ready in " +
+      `${(since(t0) / 1000).toFixed(1)} s (Transformers.js ` +
+      `${env.version}). No ticket text leaves this page.`;
+    $("go").disabled = false;
+    $("go").onclick = async () => {
+      const t = performance.now();
+      const [top] = await classify($("ticket").value);
+      $("result").textContent = `${top.label} ` +
+        `${top.score.toFixed(4)} in ${since(t).toFixed(0)} ms`;
+    };
+  </script>
+</head>
+<body>
+  <h2>Larch &amp; Lantern: ticket mood</h2>
+  <textarea id="ticket" spellcheck="false"></textarea>
+  <button id="go" disabled>Classify</button>
+  <p id="status">Loading the model...</p>
+  <p id="result"></p>
+</body>
+</html>
